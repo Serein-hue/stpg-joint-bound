@@ -1,0 +1,47 @@
+{
+  "stage": "finished",
+  "status": "complete",
+  "outcomes": {
+    "efficiency-48": {
+      "full": {
+        "inputs": 48,
+        "solved_all": 32,
+        "trials": 96,
+        "mean_capped_seconds": 6.438471638713963
+      },
+      "no_zero_screen": {
+        "inputs": 48,
+        "solved_all": 30,
+        "trials": 96,
+        "mean_capped_seconds": 8.296874491556082
+      },
+      "no_cut": {
+        "inputs": 48,
+        "solved_all": 32,
+        "trials": 96,
+        "mean_capped_seconds": 6.469203024442929
+      }
+    },
+    "maze-validation": {
+      "reference": {
+        "inputs": 30,
+        "solved_all": 0,
+        "trials": 90,
+        "mean_capped_seconds": 16.0
+      },
+      "pair": {
+        "inputs": 30,
+        "solved_all": 0,
+        "trials": 90,
+        "mean_capped_seconds": 16.0
+      },
+      "joint": {
+        "inputs": 30,
+        "solved_all": 0,
+        "trials": 90,
+        "mean_capped_seconds": 16.0
+      }
+    }
+  },
+  "failures": []
+}

@@ -1,0 +1,324 @@
+\documentclass[letterpaper]{article}
+\usepackage[submission]{aaai2027}
+\usepackage[hyphens]{url}
+\usepackage{graphicx}
+\urlstyle{rm}
+\def\UrlFont{\rm}
+\usepackage{natbib}
+\usepackage{caption}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\frenchspacing
+\pdfinfo{/TemplateVersion (2027.1)}
+\setcounter{secnumdepth}{0}
+
+\title{Joint Group-Direction Bounds for Optimal Multi-Robot Rescheduling}
+\author{Anonymous Submission}
+\affiliations{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Optimal rescheduling on a switchable temporal plan graph relies on lower bounds to rule out passing orders that cannot improve an incumbent schedule. Pairwise cost constraints can admit delay allocations that satisfy every pairwise sum while violating both directions of an unresolved precedence group. On a legal three-robot instance, the exact pairwise lower bound on the total increase is two time units, while every completion requires at least three. We present an admissible joint bound that retains a common direction for each group across all affected robot goals. We characterize when the joint bound equals the exact pairwise bound and integrate it into a budgeted search. In a controlled comparison on 288 inputs, replacing the pairwise greedy evaluator with the joint evaluator increased the number solved from 208 to 215 and reduced mean capped wall time from 5.718 to 5.211 seconds. In a new interleaved full-system comparison, the final eligible configuration solved 211 inputs and reference IGSES solved 186.
+\end{abstract}
+
+\section{Introduction}
+
+Consider a robot whose remaining route crosses the paths of two other robots. After an execution delay, allowing one of the other robots to pass first can save waiting time. The corresponding precedence decision can also propagate along later dependencies and change when several robots finish. Switchable temporal plan graphs (STPGs) encode these choices for fixed robot paths. An optimal rescheduler must find an acyclic passing order and rule out every order that would yield a smaller sum of completion times \citep{feng2024rescheduling,jiang2025speedup}.
+
+IGSES already groups precedence edges in its search and propagates delay effects to downstream goals before constructing its pairwise heuristic \citep{jiang2025speedup}. The information loss occurs in representing those effects by constraints on sums for pairs of goals. In the three-robot instance in Table~\ref{tab:example}, the exact pairwise problem allows a two-step increase entirely assigned to robot A. That satisfies both nonzero pairwise constraints. Yet the second group requires either a three-step increase for A or a one-step increase for C. Its two directions both violate the pairwise allocation. With a fixed-edge cost of 15 and an incumbent of 18, the pairwise bound of 17 on total cost still allows improvement. The joint bound of 18 rules it out.
+
+We make three contributions. First, we derive an admissible lower bound that retains a common direction for all goals affected by a group, and prove a criterion for when the specified exact pairwise relaxation already captures its value. Second, we decompose the bound into components and evaluate it within a limited search budget, retaining an admissible estimate when exact evaluation is unavailable. Third, we evaluate the full solver against reference IGSES and compare the two bound evaluators within the same search implementation. The paired comparison addresses whether the stronger estimate saves enough search to justify its cost.
+
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/route.pdf}
+\caption{A legal fixed-path instance and its direction requirements. Circles mark starts, squares mark goals, and rings mark shared cells. Initial waits establish the original passing order. The reduced graph gives a finish time of five for every robot. The pair-sum relaxation admits $(2,0,0)$ above that baseline, although neither direction of the A--C group permits that allocation.}
+\label{fig:route}
+\end{figure*}
+
+\section{Related Work}
+
+Switchable action-dependency graphs support schedule repair via mixed-integer optimization over a receding horizon \citep{berndt2024receding}. Switchable-edge search introduced execution-based and graph-based algorithms for optimizing passing orders \citep{feng2024rescheduling}. IGSES improves the graph-based search with a pairwise admissible heuristic, edge grouping, prioritized branching, and incremental updates \citep{jiang2025speedup}. BTPG-max constructs locally maximal sets of bidirectional dependencies that permit safe choices during execution \citep{su2026btpg}. Our objective is the minimum sum of completion times for one observed execution state, under the STPG feasibility rules.
+
+Pairwise dependency heuristics for conflict-based search also minimize sums of nonnegative integer cost increments under pair-sum constraints \citep{li2019heuristics}. STPG directions provide a different source of these necessary costs. We compare the specified sum relaxation to a joint model on identical profiles.
+
+The direction constraints admit a standard disjunctive formulation \citep{lee2026hull}. We examine the strength and structure of a specific longest-path relaxation built from those constraints. The solver uses two established tools, min-cut for implication closure \citep{picard1976closure} and lazy heuristic evaluation for A* \citep{tolpin2013rational}.
+
+\section{Background and Problem Formulation}
+
+An STPG search starts from a snapshot of execution with fixed remaining robot paths and observed delays. Vertices are events along those paths. Fixed edges impose the order of events within a robot's path and committed precedences between robots. A switchable inter-robot precedence has two admissible directions with endpoints specified by the STPG construction. A group collects edges whose relative orientation must be chosen consistently. A search node fixes some group directions and leaves the others undecided. We use the same grouping and feasibility rules as the reference search.
+
+Let $D$ be the directed acyclic graph induced by the fixed edges of a search node. For each vertex $v$, write $L(v)$ for its longest-path time in $D$. For robot $a$, let $t_a$ denote its terminal vertex, and let $R(v,a)$ be the longest path from $v$ to $t_a$ in $D$ when reachable. A valid completion $D^*$ chooses a direction for every remaining group and yields an acyclic graph. Its cost is $\sum_a L^*(t_a)$, where $L^*$ denotes longest-path times in $D^*$. The fixed-edge graph gives the base cost $g=\sum_a L(t_a)$.
+
+\section{Joint Group-Direction Bound}
+
+\paragraph{Direction profiles.} For a remaining group $i$, let $E_i(d)$ denote the edges contributed by orientation $d\in\{+,-\}$. For each goal, define
+\begin{equation}
+ p_{ida}=\max\!\left(\{0\}\cup
+ \{L(u)+w_{uv}+R(v,a)-L(t_a)\}\right),
+ \label{eq:profile}
+\end{equation}
+where the second set ranges over $(u,v)\in E_i(d)$ for which $t_a$ is reachable from $v$. The edge has temporal weight $w_{uv}$. The entry $p_{ida}$ is a lower bound on the increase of goal time $a$ when group $i$ takes direction $d$.
+
+\paragraph{Admissibility.} If a valid completion includes $(u,v)$, concatenating a fixed prefix to $u$, that edge, and a fixed suffix to $t_a$ gives a directed path in the completed acyclic graph. Its length is a lower bound on $L^*(t_a)$. Consequently, for the completion's directions $d_i^*$, $L^*(t_a)-L(t_a)\geq\max_i p_{i d_i^* a}$. Summing over goals and minimizing over direction assignments gives
+\begin{equation}
+ H_{\mathrm{J}}=\min_{\boldsymbol{d}}\sum_a \max_i p_{i d_i a}.
+ \label{eq:joint}
+\end{equation}
+Thus $g+H_{\mathrm{J}}$ is a lower bound on the cost of every valid completion. An empty maximum in~\eqref{eq:joint} equals zero. The minimization considers all compatible group-local choices and can therefore include assignments that induce cycles across groups. This enlargement preserves admissibility. It also explains why optimizing~\eqref{eq:joint} is a distinct subproblem within STPG search.
+
+\paragraph{Relation to a pairwise relaxation.}
+For integer profiles define
+\begin{align}
+ q_a &= \max_i\min_d p_{ida},\\
+ w_{ab} &= \max_i\min_d (p_{ida}+p_{idb}),\qquad a\ne b.
+\end{align}
+The exact pairwise relaxation minimizes $\sum_a x_a$ over nonnegative integers subject to $x_a\ge q_a$ and $x_a+x_b\ge w_{ab}$. An allocation $x$ feasible for the joint model covers all goal requirements for one direction of each group. Every such allocation satisfies both types of pairwise constraints. Hence $H_{\mathrm{J}}\ge H_{\mathrm{P}}$, where $H_{\mathrm{P}}$ is the exact pairwise optimum. Equality holds precisely when at least one optimal pairwise allocation covers a full direction of every group. If every pairwise optimum fails that test, the inequality is strict. The comparison concerns the stated sum constraints on identical profiles. The online control uses the cross-direction pair weights $\max_i\max\{\min(p_{i+a},p_{i-b}),\min(p_{i+b},p_{i-a})\}$ with greedy matching.
+
+The joint model can also be written as a standard integer program with constraints $x_a\ge (1-z_i)p_{i-a}+z_i p_{i+a}$ for each group and goal and $z_i\in\{0,1\}$. Relaxing each $z_i$ to $[0,1]$ gives the convex hull of that group's two upward-closed profile regions. Intersecting those per-group hulls gives a continuous relaxation of the joint integer model. This relation locates the comparison above within standard disjunctive modeling.
+
+\paragraph{Which information is compressed.}
+The full group requirement is $(\bigwedge_a x_a\ge p_{i+a})\lor(\bigwedge_a x_a\ge p_{i-a})$.
+It has an equivalent formulation using threshold disjunctions
+\begin{equation}
+(x_a\ge p_{i+a})\ \lor\ (x_b\ge p_{i-b})
+\quad\text{for all }a,b.
+\label{eq:threshold}
+\end{equation}
+If both full directions fail, one goal witnesses failure of each direction, violating their corresponding clause. Conversely, a satisfied full direction satisfies every clause. Thus the loss studied here occurs when these alternatives are compressed into a single pair-sum threshold. Independent-threshold binary disjunctions can retain the joint information. The value comparison and equality criterion above apply to the stated integer pair-sum relaxation.
+
+\paragraph{Unit increments.} If all entries are in $\{0,1\}$, the exact pairwise relaxation is tight for the joint model. Suppose a pairwise-feasible integer allocation fails both directions of a group. Then some goal $a$ with $x_a=0$ fails the positive direction, and some goal $b$ with $x_b=0$ fails the negative one. If $a=b$, both directions require one unit at that goal, violating $x_a\ge q_a$. If $a\ne b$, either direction requires at least one unit between the two goals, violating $x_a+x_b\ge w_{ab}$. Therefore every pairwise-feasible allocation covers a direction of each group.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Group & Original direction & Switched direction \\
+\midrule
+A--B & $(2,0,0)$ & $(0,2,0)$ \\
+A--C & $(3,0,0)$ & $(0,0,1)$ \\
+\bottomrule
+\end{tabular}
+\caption{Direction profiles for a validated three-robot STPG on a $6\times6$ grid. Each triple gives additional time at goals A, B, and C. The exact pairwise lower bound is 2 and the joint lower bound is 3 above the fixed-edge cost.}
+\label{tab:example}
+\end{table}
+
+Figure~\ref{fig:route} shows the paths. Robot A's path meets B at grid cell $(1,1)$ and C at $(1,2)$. The fixed-edge goal times are $(5,5,5)$, and the two switchable precedences give the profiles in Table~\ref{tab:example}. The positive pairwise constraints are $x_A+x_B\ge2$ and $x_A+x_C\ge1$. The only cost-2 integer points are $(2,0,0)$ and $(1,1,0)$. The first fails both directions of the A--C group, and the second fails both directions of the A--B group. Evaluating the four direction assignments gives joint increments $3,3,5,3$ in original-first lexicographic order. In the completed STPG those assignments give actual increments $3,5,8,3$, so the joint model attains the exact minimum completion cost in this example. On 24 search nodes retained from development traces, the exact joint model gives 18 strict improvements and six ties relative to the exact pairwise relaxation with the per-goal requirements.
+
+\section{Bound Evaluation and Search Integration}
+\label{sec:evaluator}
+
+The evaluator first removes a group from the bound calculation if one orientation has a zero profile at every goal. Choosing that direction cannot worsen the minimum in~\eqref{eq:joint}. It then subtracts the unavoidable increment $q_a$ at each goal by replacing $p_{ida}$ with $\max(0,p_{ida}-q_a)$ and adding $\sum_a q_a$ to the result. For every fixed direction assignment, this identity preserves the objective value. The residual objective decomposes over the connected components of the bipartite graph of groups and goals, with an edge for any positive residual requirement.
+
+\paragraph{When a component can use one cut.} Write $r_{ida}=\max(0,p_{ida}-q_a)$. For a fixed group--goal pair, at most one orientation has a positive residual, since $q_a\ge\min_d p_{ida}$. Let $z_i$ encode the direction and let $y_{a\lambda}$ indicate that the residual at goal $a$ reaches a positive profile level $\lambda$. A nonzero entry requires an implication from its direction literal ($z_i$ or $\neg z_i$) to $y_{a\lambda}$. At each goal, higher levels imply lower ones. If the distinct levels are $\lambda_1<\cdots<\lambda_k$, the cost of a true $y_{a\lambda_j}$ is $\lambda_j-\lambda_{j-1}$, with $\lambda_0=0$.
+
+Label each group--goal edge 0 for a positive-direction requirement and 1 for a negative-direction requirement. Suppose there is a binary label at each group and goal whose XOR agrees with the edge labels. Complement the group variable and all threshold variables of a goal when their respective vertex labels are 1. Under this relabeling, each required clause becomes an implication between positive variables, possibly with its order reversed. Threshold implications at a goal remain implications since all its thresholds use the same label. Thus the weighted implication closure can be solved by one $s$--$t$ cut. Implication arcs have capacity exceeding the sum of all threshold cost increments. Finite unary arcs charge the threshold cost on the appropriate side of the cut. This reduction is exact for the residual component whenever the XOR system is consistent. The implementation checks consistency by propagating labels through the component.
+
+\paragraph{Budget and fallback.} We enumerate components of at most 12 groups when the work estimate $2^m m a$ fits the remaining two-million-operation allowance, where $m$ and $a$ are the numbers of groups and goals in the component. Otherwise, an eligible component uses the cut evaluator, with a soft deadline checked inside flow computation. For any component $C$ whose exact evaluation is skipped or interrupted, we use
+\begin{equation}
+ \ell_C=\max_{i\in C}\min_d\sum_{a\in C} r_{ida}.
+\end{equation}
+For any orientation assignment, its component objective dominates the selected profile sum of each group. It therefore dominates every group's minimum directional sum and also $\ell_C$. Summing exact component values and fallback lower bounds gives an admissible increment. A fallback can also retain the valid matching estimate from the same profiles by taking a maximum. If the numeric or graph checks reject the strengthened estimate, the node keeps its existing admissible estimate. The exact comparison above concerns the mathematical model. The budgeted estimate can be weaker than the exact joint value.
+
+\begin{algorithm}[t]
+\caption{Deferred refinement at removal from OPEN}
+\label{alg:pop}
+\begin{algorithmic}[1]
+\REQUIRE Node $n$ with fixed-edge cost $g(n)$, existing admissible increment $h(n)$, and a feasible incumbent cost $U$
+\IF{$n$ has already been evaluated}
+  \RETURN \textsc{Expand}
+\ENDIF
+\STATE $f_0 \gets g(n)+h(n)$
+\IF{$f_0 \ge U$}
+  \RETURN \textsc{Discard}
+\ENDIF
+\STATE $\widehat H \gets$ certified budgeted estimate, or $h(n)$ on rejection
+\STATE $h(n) \gets \max\{h(n),\widehat H\}$
+\IF{$g(n)+h(n)\ge U$}
+  \RETURN \textsc{Discard}
+\ENDIF
+\IF{$g(n)+h(n)>f_0$}
+  \STATE Mark $n$ evaluated and reinsert it with its new key
+  \RETURN \textsc{Requeued}
+\ENDIF
+\RETURN \textsc{Expand}
+\end{algorithmic}
+\end{algorithm}
+
+\paragraph{Search invariant.} The search queues a new node using its existing bound and applies Algorithm~\ref{alg:pop} before the reference expansion and termination checks. The maximum of two admissible increments remains admissible. A discarded node thus has no completion strictly better than the feasible incumbent. Refinement changes the queue key only after removing the node and reinserts it before any expansion whenever the key rises. For the reference cost-preserving terminal condition, a feasible completion attains the fixed-edge cost $g(n)$, so the admissible nonnegative increment must be zero. When such a terminal node is popped, every branch remaining in OPEN has a lower bound no smaller than that terminal cost. If OPEN is exhausted, the incumbent is optimal because every skipped branch either is infeasible or cannot improve it. This argument assumes the reference branching covers all feasible group assignments and uses the admissible queue key, as in unweighted GSES/IGSES \citep{feng2024rescheduling,jiang2025speedup}.
+
+\paragraph{Zero-contribution filtering.}
+If a group has a direction with zero requirement at every goal, selecting that direction incurs no cost in the joint relaxation. Removing the group therefore preserves its optimal value. In the implementation, all fixed-graph inequalities for that direction can certify this case before full target profiles are built. The original group remains available to the STPG search. Within a node, retained edge--group associations are reused to avoid repeating group lookup. Preparation is deferred until an eligible node requests refinement.
+
+\section{Experimental Setup}
+
+\paragraph{Benchmark.} We used 288 delay inputs from the public IGSES benchmark, pinned to commit \texttt{25fb931}. The set covers Paris, lak303d, Random, and Warehouse. For each map we used three robot counts and four scenario identifiers per count. Each of the resulting 48 paths was paired with two snapshots for each delay probability in $\{0.002,0.01,0.03\}$. The manifest excluded development identifiers and duplicate source routes, required complete data across the selected conditions, and ranked eligible identifiers by the SHA-256 digest of a fixed string containing the map and identifier. The four maps appeared during development. The scenario identifiers in this set were reserved for evaluation.
+
+\paragraph{Protocol and comparisons.} Each configuration was run twice per input with alternating execution order on a single pinned core of an Intel Xeon Silver 4214 server running Ubuntu 20.04. The controlled solver was built with GCC 9.4.0, C++17, \texttt{-O2}, and Boost 1.85.0. The resource limits per process were 16 seconds wall time and 8 GiB of address space. A case counts as solved when both repetitions terminate optimally within the limit and the returned graph passes independent validation. The validation checks graph legality and the reported objective. We report capped wall time over all runs, charge unsuccessful runs 16 seconds, and compare expanded nodes and wall times on jointly solved inputs. The wall-time window includes graph construction, grouping, bound evaluation, search, and solution output. Independent validation is outside that window.
+
+The first comparison interleaves the reference IGSES solver and the full solver on the frozen manifest. The full solver in this batch uses a conflict-graph trigger requiring a vertex of degree at least two. The evaluator ablation shares one executable, profile construction, numerical checks, search policy, and invocation at every eligible node. Its sole configuration change selects either the joint evaluator or greedy matching from the same profiles. A separate invocation ablation fixes the executable, joint evaluator, and fallback logic across four policies. They skip all joint evaluations, invoke at every eligible node, invoke at the first and every fourth eligible node thereafter, or use the conflict-graph trigger. A node is eligible when the original bound lies below the feasible incumbent cost. Seven physical cores handle disjoint subsets in this batch. Every policy and repetition for a given input runs on the same core. We rotate policy order by input and reverse it for the second repetition. Wall time includes preparation, screening, and policy decisions.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Solved} & \multicolumn{2}{c}{Capped wall time (s)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Map & IGSES & Full & IGSES & Full \\
+\midrule
+Paris & 48 & 47 & 7.162 & 7.070 \\
+lak303d & 49 & 57 & 6.450 & 4.787 \\
+Random & 45 & 50 & 6.679 & 5.765 \\
+Warehouse & 48 & 61 & 6.659 & 3.207 \\
+\midrule
+All & 190 & 215 & 6.738 & 5.207 \\
+\bottomrule
+\end{tabular}
+\caption{Interleaved full-system comparison on 72 inputs per map. The full configuration uses the conflict-graph trigger. Each solved input was optimal and verified in both trials. Capped wall time includes unsuccessful trials.}
+\label{tab:main}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{figures/completion.pdf}
+\caption{Finish-time distributions from the recorded 16-second runs. An input enters a curve when both repetitions have returned verified optimal graphs. Each panel keeps its own executable and comparison protocol. The right panel changes only the bound evaluator.}
+\label{fig:completion}
+\end{figure*}
+
+\section{Results}
+
+\paragraph{Final-configuration system comparison.} After selecting every-eligible invocation, we froze the two existing executables and repeated the 288-input comparison with reference IGSES. Each input ran twice per setting on one fixed core, in AB/BA order; 16 physical cores handled disjoint inputs. The reference solved 186 inputs and eligible joint solved 211. Capped mean wall times were 7.112 and 5.529 seconds. Both solved 186 inputs with equal verified optima; 25 were joint-only and 0 reference-only. This batch measures the final configuration directly. A separate clean-directory build passed eight four-map returned-graph checks. Early portions of a concurrent clean build were initially unpinned; its processes were subsequently pinned to a distinct core. This shared-machine interference is a timing limitation.
+
+
+
+The full configuration solved 25 more inputs than reference IGSES and reduced mean capped wall time by 22.7\% (Table~\ref{tab:main}). Both solvers attained the same verified optimum on 189 inputs. Only the full configuration solved 26, only IGSES solved one (on Paris), and neither solved the remaining 72 within the limit. Warehouse showed the largest change in solves, from 48 to 61.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Solved} & \multicolumn{2}{c}{Capped wall time (s)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Map & Pair & Joint & Pair & Joint \\
+\midrule
+Paris & 47 & 47 & 7.168 & 7.097 \\
+lak303d & 54 & 57 & 5.074 & 4.820 \\
+Random & 48 & 50 & 6.036 & 5.744 \\
+Warehouse & 59 & 61 & 4.594 & 3.181 \\
+\midrule
+All & 208 & 215 & 5.718 & 5.211 \\
+\bottomrule
+\end{tabular}
+\caption{Evaluator ablation on the same 288 inputs. One executable invokes either pairwise greedy matching or the joint evaluator on the same eligibility rule. Both settings use the same implementation for constructing direction profiles.}
+\label{tab:evaluator}
+\end{table}
+
+\paragraph{Same-implementation comparison.} Under the 16-second limit, the group-profile pairwise greedy bound solved 208 inputs and the joint bound solved 215 (Table~\ref{tab:evaluator}). Both settings solved 208 inputs at the same verified optimum, only the joint setting solved seven, and both timed out on the remaining 73. Mean capped wall time over all runs fell from 5.718 to 5.211 seconds (8.9\%). On jointly solved inputs, the median per-input ratio of joint to pairwise wall time was 0.960. Across the 416 runs per setting on these inputs, expanded nodes fell from 262,342 to 143,982 (45.1\%), and logged bound invocations fell from 355,342 to 203,440 (42.7\%). Profile construction totaled 33.35 and 17.58 seconds, respectively. Bound evaluation totaled 50.25 and 30.31 seconds. The latter totals divided by logged invocations are 141 and 149 microseconds, respectively. These averages reflect the nodes reached by each search and include invocations that returned the original bound.
+
+\paragraph{Where the results differ.} The seven additional solves occurred in lak303d (three), Random (two), and Warehouse (two). For Warehouse instance 23 with 150 robots at $p=0.002$ in snapshot 0, both settings obtained cost 14,488. Per run, expansions fell from 4,484 to 485 and bound invocations from 7,114 to 931. Mean wall time fell from 14.40 to 1.78 seconds. In Warehouse instance 24 at the same size, the joint setting solved two snapshots in under 3 seconds in both trials where the pairwise setting timed out. The timed-out processes did not report expansion totals. Paris yielded 47 solves with each setting. On 24 completed Paris inputs, both settings rejected the strengthened bound because of restrictions on edge encoding or exact-integer search keys. In one such input (instance 14, 160 robots, $p=0.002$, snapshot 1), each setting expanded exactly 807 nodes and took about 5.84 seconds. These examples illustrate the aggregate results and were identified after the run.
+
+Among the 430 optimal joint runs, 184 completed at least one minimum cut. The logs also recorded 140,152 invocations that used a fallback value on at least one component. The end-to-end comparison measures this budgeted evaluator, including its exact and fallback paths.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrr}
+\toprule
+Invocation policy & Solved & Capped time (s) \\
+\midrule
+Skip joint evaluation & 187 & 6.947 \\
+Every eligible node & 211 & 5.385 \\
+Every fourth eligible node & 204 & 6.089 \\
+Conflict-graph trigger & 211 & 5.406 \\
+\bottomrule
+\end{tabular}
+\caption{Four invocation policies on the same 288 inputs, sharing executable, evaluator, and fallback logic. The wall-time average includes all runs and caps unsuccessful runs at 16 seconds.}
+\label{tab:policy}
+\end{table}
+
+\paragraph{When joint evaluation pays off.} Evaluating at every eligible node increased solves from 187 to 211 and reduced mean capped wall time by 22.5\% relative to skipping joint evaluation (Table~\ref{tab:policy}). On the 187 jointly solved inputs, the verified optima agreed and total expansions across the 374 runs per setting fell from 316,140 to 93,082. The median per-input wall-time ratio was 0.997. The 24 additional solves accounted for about 65\% of the aggregate capped time saved. They came from Warehouse (13), lak303d (6), and Random (5).
+
+The conflict-graph trigger and invocation at every eligible node solved the same 211 inputs. Across their 422 successful runs per setting, screening reduced invocations from 282,516 to 275,511 and saved 0.90 seconds in aggregate evaluator time, while screening itself took 4.25 seconds. The median paired wall-time ratio for screening was 1.001. All four policies solved 46 Paris inputs.
+
+\paragraph{A Paris cutoff case.} In the original full-system batch, both solvers reported cost 49,642 after expanding 1,728 nodes. Only the reference completed within the 16-second process budget. The full solver fell back on every joint evaluation because its edge-encoding certificate rejected the 49,673-vertex graph. Its conflict scans added about 0.144 seconds per run, exceeding the reference's roughly 0.070-second margin. A follow-up with the original executable verified identical returned graphs and zero scan time for the every-eligible-node policy. The original process cutoff determines the main-table outcome.
+
+
+\paragraph{Variation across paths and conditions.}
+The 288 inputs share 48 source paths, each with six delay conditions. Grouping solve-count differences by source path, the historical full system improved 16 paths, tied 31, and regressed on one. The controlled evaluator improved six paths and tied 42. Omitting Warehouse as a sensitivity calculation leaves gains of 12 and five solved inputs, respectively, among the other 216 inputs. The full-set tables retain Warehouse. Under the controlled evaluator protocol, solves at low, medium, and high within-map robot counts were 95/95, 68/72, and 45/48 for pair/joint. At delay probabilities 0.002, 0.01, and 0.03 they were 81/82, 70/72, and 57/61. These are descriptive slices of correlated inputs.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{figures/roots.pdf}
+\caption{Joint minus exact pair-sum model value on the frozen 48-input development subset. There are 33 strict gains, four ties, and 11 unavailable roots. Gray markers below zero denote unavailable values, with squares for common successes and crosses for common timeouts. For available roots, blue circles and orange crosses show the corresponding pair-greedy/joint full-search outcome. Root model values are measured offline before taking the maximum with the existing search bound.}
+\label{fig:roots}
+\end{figure*}
+
+\paragraph{Exact pair-sum control.}
+We selected the numerically first reserved scenario per old map, retained all three robot counts, and used probabilities 0.002 and 0.03 with both snapshots, giving 48 inputs. Three settings shared profiles, eligibility, certification, search, and fallback. They used greedy pair evaluation, a budgeted integer pair-sum solver with per-goal constraints, or joint evaluation. The generic solver was SciPy 1.15.3/HiGHS with a 20-ms solver allowance per call. Only reported optima passing integer, objective, and numerical-domain checks were used. A persistent Python interpreter served each search process. Initialization, conversion, modeling, and solving were charged to its wall time.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrr}
+\toprule
+Evaluator & Solved / 48 & Capped time (s)\\
+\midrule
+Pair greedy &32&6.736\\
+Budgeted exact pair-sum &27&8.762\\
+Joint, eligible &32&6.366\\
+\bottomrule
+\end{tabular}
+\caption{Two repetitions on each development input. The solver allowance excludes model construction, while the reported process time includes it.}
+\label{tab:strong}
+\end{table}
+
+The joint and greedy settings solved the same 32 inputs. All three solved 27 inputs in both repetitions. On those 54 runs per setting, expansions totaled 10,378, 9,880, and 6,916 and mean wall times were 1.279, 3.133, and 1.061 seconds. Generic integer optimization recovered the specified pair-sum optimum on 11,020 of 11,022 reported completed-run calls, with two fallbacks. Timeout calls lack complete counters. These measurements concern this budgeted implementation, including its language bridge and generic solver costs.
+
+\paragraph{Linking bound strength to search behavior.}
+Of the 48 attempted roots, 37 yielded comparable profiles. Solving both mathematical models offline for up to two seconds each gave 33 strict joint improvements and four ties (Figure~\ref{fig:roots}). The remaining 11 profiles were unavailable. Among the 33 strict-gain inputs, 24 were solved by both greedy and joint search, with joint faster on 22; their median time ratio was 0.826. Nine remained unsolved by both. All four tied-root inputs were solved, with median ratio 1.004.
+
+For Warehouse scenario 14, 150 robots, $p=0.03$, snapshot 1, exact root model increments were 30 and 34. The greedy/joint search runs had the same verified optimum. Their total expansions across two runs were 1,836 and 428 and mean wall times were 3.635 and 0.977 seconds. Conversely, Paris scenario 14 with 120 robots, $p=0.002$, snapshot 0 had a one-unit root gain and 128/120 total expansions, but a time ratio of 1.006. Two runs cannot establish that small regression as stable. These observations connect model strength with measured search behavior, while retaining cases where extra computation offers little benefit.
+
+\paragraph{New-map validation.}
+After fixing the eligible configuration, we generated paths on MovingAI maps \texttt{random-\allowbreak32-32-20} and \texttt{room-\allowbreak32-32-4}, using random scenario identifiers 1 and 2 and 40/60 robots. Author PBS was limited to 60 seconds per path. The original delay-generation semantics were used with an explicit root seed 20261127, probabilities 0.002/0.01/0.03, and two snapshots. Paths and delay files were hashed before rescheduling. Three configurations ran three repetitions per input, with rotated orders, one fixed core per input, and the same process limits.
+
+The initial plan comprised 48 inputs. After four process errors exposed an input issue, a uniform check of all initial-direction TPGs found six cyclic graphs, all derived from the same Room path. They were recorded as invalid, without replacements, leaving 42 valid inputs. This eligibility correction was made after execution began. The original inputs, cycle witnesses, and failed runs are retained.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrr}
+\toprule
+Configuration & Solved / 42 & Capped time (s)\\
+\midrule
+Reference IGSES &18&9.564\\
+Same-code pair greedy &19&9.203\\
+Joint, eligible &19&8.984\\
+\bottomrule
+\end{tabular}
+\caption{New maps, requiring success in all three repetitions. All 42 legal inputs are retained.}
+\label{tab:new}
+\end{table}
+
+On Random, solves were 13/14/14 out of 24, and on Room they were 5/5/5 out of 18. Joint and same-code greedy solved the same 19 inputs; their median paired time ratio was 0.702. The additional solve relative to reference IGSES was also obtained by same-code greedy. The joint evaluator's gain here is a time reduction on common successes.
+
+\paragraph{Stability near the cutoff.}
+The historical system batch had eight inputs with at least one successful run between 12 and 16 seconds. We reran all eight in five alternating repetitions using the original configurations. Reference IGSES completed 8/40 runs and the original conflict-triggered system 22/40; success in all five repetitions occurred on one and four inputs, respectively. Capped means were 15.841 and 12.220 seconds. This deliberately selected cutoff subset characterizes repetition sensitivity.
+
+\section{Limitations}
+
+Profiles use one newly inserted edge with a fixed prefix and suffix. Combinations of inserted edges can produce additional temporal effects: one direction assignment in the three-robot example has joint increment five and true increment eight. Budget fallbacks can weaken the estimate further. Our dominance result concerns the defined pair-sum model; threshold disjunctions retain all group directions. Enumeration, implication closure, lazy evaluation, and disjunctive encodings have established foundations. The contribution combines the identified compression loss, its value characterization, and a bounded STPG evaluator with measured search benefit.
+
+The 288 inputs share maps and source paths, and two repetitions provide limited information about fine runtime differences. The 48-input study is development evidence. New-map inputs were generated with one root seed and required a disclosed post-start legality correction. Results concern optimal rescheduling of a fixed observed snapshot under the STPG collision model. Continuous robot dynamics and execution under subsequent disturbances require further evaluation.
+
+\section{Conclusion}
+
+Requiring a common orientation for each unresolved group can tighten the lower bound used in optimal STPG search. Our budgeted evaluation preserves admissibility and improves the number of solved instances on the 288 reserved inputs in both the full-system and evaluator comparisons. The controlled invocation ablation establishes a gain from enabling the joint bound under the same search setup. The largest gain occurred on Warehouse, and invoking the bound at every eligible node performed comparably to the conflict-graph trigger.
+
+\paragraph{Availability.}
+The supplement provides the frozen input manifest, measured trial tables, graph validation entry point, source configuration, and figure-generation scripts. Solver reruns use the pinned public benchmark and report complete process wall time. Detailed proofs and implementation correspondence accompany the manuscript.
+
+\bibliography{references}
+\end{document}

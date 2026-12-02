@@ -1,0 +1,29 @@
+{
+  "overall": {
+    "igses": {
+      "solved_all": 18,
+      "cases": 42,
+      "trials": 126,
+      "optimal_runs": 54,
+      "mean_capped_seconds": 9.563991913409343
+    },
+    "pair": {
+      "solved_all": 19,
+      "cases": 42,
+      "trials": 126,
+      "optimal_runs": 57,
+      "mean_capped_seconds": 9.202620753264497
+    },
+    "joint": {
+      "solved_all": 19,
+      "cases": 42,
+      "trials": 126,
+      "optimal_runs": 57,
+      "mean_capped_seconds": 8.983962496432165
+    }
+  },
+  "valid_inputs": 42,
+  "original_planned": 48,
+  "invalid_inputs": 6,
+  "resume_wall_seconds": 437.3432454932481
+}

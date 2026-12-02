@@ -1,0 +1,96 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,url}
+\title{Supplement: Joint Group-Direction Bounds}
+\author{Anonymous submission}
+\date{}
+\begin{document}
+\maketitle
+\section{Assumptions and admissibility}
+Let the fixed residual graph be a finite weighted DAG. Every legal completed STPG retains its fixed edges and chooses a consistent orientation for every unresolved group. Reverse edges use the original STPG endpoint rule. For fixed longest-path distances $L$ and reverse distances $R$, define
+\[
+p_{ida}=\max\bigl(\{0\}\cup\{L(u)+w_{uv}+R(v,t_a)-L(t_a):(u,v)\in E_i(d),v\leadsto t_a\}\bigr).
+\]
+Only reachable suffixes are included. The outer set includes zero, which also specifies the empty-set case.
+For any legal completion, a longest fixed prefix, its selected edge, and a longest fixed suffix form a path. A repeated vertex in that concatenation would imply a cycle in the completed graph, contradicting legality. Thus the completion's goal increase dominates the selected profile for every group. It dominates their maximum at that goal. Summing over goals and minimizing over all group choices yields an admissible extra cost. Cross-group infeasible assignments enlarge the minimization domain, preserving this inequality.
+
+\section{Pair-sum dominance and its exact boundary}
+For integer profiles let $q_a=\max_i\min_d p_{ida}$ and
+$w_{ab}=\max_i\min_d(p_{ida}+p_{idb})$.
+Let $\mathcal P$ contain the nonnegative integer vectors satisfying
+$x_a\ge q_a$ and $x_a+x_b\ge w_{ab}$, and let $\mathcal J$ contain those vectors that cover at least one complete direction of every group.
+For $x\in\mathcal J$, choose its covered direction $d_i$. Then
+$x_a+x_b\ge p_{id_i a}+p_{id_i b}\ge\min_d(p_{ida}+p_{idb})$.
+The per-goal inequalities follow in the same way, hence $\mathcal J\subseteq\mathcal P$.
+Both problems attain their minima because profiles are finite, a feasible finite vector exists, and their integer objective is bounded below.
+Therefore $H_J\ge H_P$. Equality holds exactly when at least one minimizer over $\mathcal P$ belongs to $\mathcal J$. A single uncovered pair-sum minimizer cannot establish strictness if other minimizers exist.
+
+For each group, its entire disjunction is equivalent to
+\[
+\bigwedge_{a,b}[(x_a\ge p_{i+a})\lor(x_b\ge p_{i-b})].
+\]
+Indeed, if each direction fails, select a failing goal for each direction to obtain a violated clause. If one direction is covered, every clause holds. This equivalence includes $a=b$. Dominance is specific to sum compression.
+
+If every profile entry is 0 or 1, every $x\in\mathcal P$ covers a group direction. Otherwise both failing directions have witnesses $a,b$ with zero increments. If $a=b$, its per-goal constraint is violated. If $a\ne b$, the group's directional pair sum is at least one in either direction, contradicting the pair-sum constraint. Thus $\mathcal P=\mathcal J$ for these profiles.
+
+\section{Legal example and the standard relaxation}
+The included \texttt{data/toy.path} describes three collision-free grid paths with initial waits. Their compressed residual chains have six vertices each and initial state zero. Goals have fixed longest-path time five. Original switchable edges are $B_2\to A_1$ and $C_4\to A_2$, with reverses $A_2\to B_1$ and $A_3\to C_3$.
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+Directions (AB,AC)&Joint increment&Completed-graph increment\\
+\midrule
+Original, original&3&3\\
+Original, reversed&3&5\\
+Reversed, original&5&8\\
+Reversed, reversed&3&3\\
+\bottomrule
+\end{tabular}
+\end{center}
+The exact pair-sum optimum is two, attained at $(2,0,0)$ or $(1,1,0)$. Neither allocation covers all groups.
+With original directions encoded by $z_1,z_2=1$, the standard continuous relaxation imposes
+$x_A\ge2z_1$, $x_B\ge2(1-z_1)$,
+$x_A\ge3z_2$, $x_C\ge1-z_2$, $0\le z_i\le1$.
+Its optimum is $7/3$, attained by $(x_A,x_B,x_C,z_1,z_2)=(2,0,1/3,1,2/3)$.
+The inequalities imply $x_A/3+x_C\ge1$ and $x_A+x_B\ge2$.
+Adding the first to two thirds of the second gives
+$x_A+(2/3)x_B+x_C\ge7/3$, and nonnegative $x_B$ proves the objective lower bound.
+The binary model's optimum is three. These are standard disjunctive encodings on the same profiles.
+
+\section{Normalization, decomposition, and zero groups}
+For any direction assignment, $\max_i p_{id_i a}\ge q_a$. Consequently
+\[
+\max_i p_{id_i a}=q_a+\max_i\max(0,p_{id_i a}-q_a).
+\]
+In the residual bipartite incidence graph, an objective goal belongs to one connected component. Directions of a group and their residual goals belong to that same component. Components therefore have disjoint decision variables and disjoint residual objective terms, permitting addition of their minima.
+If one group direction is all zero, choose it for free for any fixed assignment of the remaining groups. Dropping the group preserves the relaxed optimum. This operation does not remove the group from the actual STPG branching problem.
+
+\section{Exact cut case and budget fallback}
+Each residual group--goal pair has a positive requirement in at most one orientation. Threshold indicators represent each distinct residual level, with successive differences as costs and higher-to-lower implications.
+Suppose the signed incidence graph admits group and goal labels whose XOR equals its edge label, positive-direction requirements being zero. Complement the corresponding Boolean variables. Each group-to-threshold clause becomes an implication, potentially with reversed direction. All levels of a goal are complemented together, preserving threshold implications. Positive unary coefficients are charged on their selected cut side, complemented costs on the opposite side. An implication capacity greater than the sum of all finite unary costs prevents violation in an optimal cut. This is a sufficient condition for exact single-cut evaluation. Failure of this condition says nothing about the existence of other polynomial reductions.
+
+Enumeration returns the exact component value when completed. For an unevaluated component $C$,
+$\ell_C=\max_{i\in C}\min_d\sum_{a\in C}r_{ida}$ is valid because every assignment's cost dominates each selected group's sum. Add exact component values and valid component fallbacks, then take the maximum with the previous admissible search bound. Numerical checks use the certified integer domain and preserve the previous bound on rejection. The two-ms check is a soft cut-computation deadline. Profile construction, normalization and conversion have their measured costs.
+
+\section{Search guarantee and implementation correspondence}
+Refinement occurs after removal from OPEN. Any increased queue key is reinserted before expansion. A node whose admissible total bound reaches a feasible incumbent cannot improve that incumbent. Completion and queue-exhaustion optimality follow from valid branching coverage and the original cost-preserving terminal condition. Optimality applies when the algorithm finishes within its resources.
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Property&Implementation location in the archived source\\
+\midrule
+Profiles and integer checks&\texttt{indexed\_kernel.h}\\
+Residual components and enumeration&\texttt{joint\_core.h}\\
+Signed cut and budget fallback&\texttt{hybrid\_backend.h}\\
+Deferred refinement and requeue&\texttt{lazy\_dispatch.h}\\
+Eligibility and trigger costs&\texttt{policy\_features.h}\\
+Independent graph verification&\texttt{validate\_graph.py}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Experimental units and reproducibility}
+The original 288 inputs share 48 routes, each tested under six delay conditions. Counts are input-level, requiring all repetitions to finish optimally and pass validation. Timing means assign 16 seconds to unsuccessful runs. Repetitions and snapshots sharing routes are correlated. Map and route slices are descriptive. The cutoff subset was selected from prior outcomes and is used solely for repetition sensitivity.
+The new-map plan had 48 inputs. A post-start check, triggered by four process errors, uniformly found six cyclic initial TPGs on one Room route. All six are retained as invalid with no replacements; all 42 legal inputs enter the new-map table. Supplemental trial tables identify batches and configurations. Missing timeout counters remain missing. The raw wall time measures preparation, grouping, profile evaluation, search, and output. Independent validation runs after that timer.
+\end{document}

@@ -1,0 +1,53 @@
+{
+  "command": {
+    "command": [
+      "g++",
+      "-O2",
+      "-std=c++17",
+      "-I<RESEARCH_ROOT>/stpg-unified-20261202-r01/ablation-build/code",
+      "-I<RESEARCH_ROOT>/2026-11-01-envelope-r01/author/inc",
+      "-I<RESEARCH_ROOT>/2026-11-01-envelope-r01/deps/boost_1_85_0",
+      "<RESEARCH_ROOT>/stpg-unified-20261202-r01/ablation-build/code/search_runner.cpp",
+      "<RESEARCH_ROOT>/stpg-unified-20261202-r01/ablation-build/code/Astar_search.cpp",
+      "<RESEARCH_ROOT>/stpg-unified-20261202-r01/ablation-build/code/heuristic_observed.cpp",
+      "<RESEARCH_ROOT>/2026-11-01-envelope-r01/author/src/graph/generate_graph.cpp",
+      "<RESEARCH_ROOT>/2026-11-01-envelope-r01/author/src/graph/graph.cpp",
+      "<RESEARCH_ROOT>/2026-11-01-envelope-r01/author/src/Algorithm/graph_algo.cpp",
+      "<RESEARCH_ROOT>/2026-11-01-envelope-r01/author/src/util/Timer.cpp",
+      "-o",
+      "<RESEARCH_ROOT>/stpg-unified-20261202-r01/ablation-build/search",
+      "-I<PYTHON_HOME>/include/python3.10",
+      "-L<PYTHON_HOME>/lib",
+      "-Wl,-rpath,<PYTHON_HOME>/lib",
+      "-Wl,--export-dynamic",
+      "-lpython3.10",
+      "-ldl",
+      "-lm",
+      "-lpthread",
+      "-lutil"
+    ],
+    "exit": 0,
+    "elapsed": 29.857641626149416
+  },
+  "binary_sha256": "3e93c3cd60ef0978c1e430243bb139447bb21332116a346428fee66ede935475",
+  "source_sha256": {
+    "lazy_dispatch.h": "95ab4470134b5df99b68ba4473b53bfb3511c2400efdcb3eed1a3da4efe963f7",
+    "heuristic_observed.cpp": "2b627b6178b91e8aa02f4c80ff953ff8fab866f9fa77f9508ba7678be4495563",
+    "search_kernel.h": "d735c0467a812e959baed09992c456b9aabae23d2632b75969780423ffd35235",
+    "bounded_joint.h": "f04772b86e17799c95b4dfc065f8356daead489f621c21f4274451e45a61fcfb",
+    "full_search_kernel.h": "0875b0adb05c1fe28cdb593081d79cec52dc7ab036ec6b4fc977539ea7391e27",
+    "root_group_index.h": "7933172bd24f031217e5dc977b178359ce832b40bb92f1a4e195591dcd7b0907",
+    "search_runner.cpp": "aabc4219bfbf7a8872903a4f41a3b8b93a337ca4f82583967e25f21f9989581c",
+    "hybrid_backend.h": "58adda7620001fc9326753e5b7c35f866513c7f397cf2ac8929892df637f8044",
+    "strong_pair_bridge.h": "e486bab5b356db2878bd19e989f3308458a09566154907dda6462dd76c42d710",
+    "Astar_search.cpp": "c52f8a0e3eff8780293ed7988b420e7554660ea3f89bee02b0940d6d0151fd91",
+    "search_pilot.h": "6794b77b635eb3b00b3ebde03ce31a149751c4a57d49a8b2f744681a6b282182",
+    "policy_features.h": "6be5287f706640d49ff417f57e68223129bf8e6a51824d7533e1b543b3324444",
+    "profile_capture.h": "182bacbd79baae6c3aed2940fd4fa6735cf3118ba6461cb6eafb0919412e9264",
+    "indexed_kernel.h": "5a802e7e4a9e80d0995eb6449c022ba1a294d84f1008b698561b6c4fa9374c8d",
+    "controlled_kernel_v2.h": "1ec4f656768c927b09dd48cc6d2871652db208d2cb58bdebdcd84c7d99a1b2b9",
+    "joint_core.h": "8e04f63447641cb34f4209995e0175404cb8d88a0b87d2147a639026afbc5fb9",
+    "reference_v2.h": "d1fd703b04b6789fa1def49a96c0a6cdd2b0c1cc89c911273e75c52260ac7d3f"
+  },
+  "changes": "one environment-controlled zero-group screen; root capture guard corrected only for diagnostics"
+}

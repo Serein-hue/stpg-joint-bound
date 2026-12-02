@@ -1,0 +1,34 @@
+#pragma once
+#include "Algorithm/heuristic.h"
+#include "group/group.h"
+#include <cmath>
+#include <cstdint>
+#include <limits>
+namespace group_reference {
+constexpr int64_t EXACT_LIMIT=1LL<<24;
+inline bool small_integer(double x){return std::isfinite(x)&&x>=0&&x<=EXACT_LIMIT&&std::floor(x)==x;}
+inline bool safe_sum(double g,double h){return small_integer(g)&&small_integer(h)&&int64_t(g)+int64_t(h)<=EXACT_LIMIT;}
+struct Result{COST_TYPE h;int64_t matching=0;bool fallback=true;std::string reason;std::vector<int64_t>matrix;};
+// Call after the author's pathmax, before g+h/queue construction, w=1 only.
+// Failure preserves the supplied old h; no numeric value from a failed group
+// computation is allowed to reach pruning. No state is cached or changed.
+inline Result compute(const std::shared_ptr<Graph>&graph,const std::shared_ptr<std::vector<COST_TYPE>>&L,const std::shared_ptr<std::vector<std::shared_ptr<std::map<int,COST_TYPE>>>>&R,const std::shared_ptr<GroupManager>&manager,COST_TYPE g,COST_TYPE old_h,double astar_weight=1){
+ Result out;out.h=old_h;auto fail=[&](const char*s){out.reason=s;out.matrix.clear();return out;};
+ if(astar_weight!=1||!safe_sum(g,old_h))return fail("unsupported_old_key_or_weight");
+ int K=graph->get_num_agents(),V=graph->get_num_states();std::vector<int>goals(K);int64_t exact_g=0;
+ for(int a=0;a<K;a++){goals[a]=graph->get_global_state_id(a,graph->get_num_states(a)-1);if(!small_integer((*L)[goals[a]]))return fail("goal_not_small_integer");exact_g+=int64_t((*L)[goals[a]]);}
+ if(exact_g>EXACT_LIMIT||exact_g!=int64_t(g))return fail("base_float_sum_mismatch");
+ for(int u=0;u<V;u++){if(!small_integer((*L)[u]))return fail("L_not_small_integer");for(auto &x:*(*R)[u])if(x.first<0||x.first>=K||!small_integer(x.second))return fail("R_not_small_integer");for(int v:graph->get_out_neighbor_global_ids(u))if(!small_integer(graph->edge_manager->get_edge(u,v).cost))return fail("fixed_weight_not_small_integer");}
+ struct Profiles{int raw=-1,reverse=-1;std::vector<int64_t>F,B;};std::map<int,Profiles>profiles;
+ for(int u=0;u<V;u++)for(int v:graph->switchable_type2_edges->get_out_neighbor_global_ids(u)){
+  if(u<=0||v+1>=V||DEFAULT_EDGE_COST!=1||graph->edge_manager->get_edge(u,v).cost!=1)return fail("unsupported_type2");
+  auto a=graph->get_agent_state_id(u),prev=graph->get_agent_state_id(u-1),b=graph->get_agent_state_id(v),next=graph->get_agent_state_id(v+1);if(prev.first!=a.first||prev.second+1!=a.second||next.first!=b.first||next.second!=b.second+1)return fail("reverse_endpoint");
+  int raw=manager->get_group_id(u,v),reverse=manager->get_group_id(v+1,u-1);if(raw<0||reverse<0)return fail("missing_group");auto& P=profiles[std::min(raw,reverse)];if(P.raw<0){P.raw=raw;P.reverse=reverse;P.F.assign(K,0);P.B.assign(K,0);}else if(P.raw!=raw||P.reverse!=reverse)return fail("mixed_group_polarity");
+  for(int direction=0;direction<2;direction++){int src=direction?v+1:u,dst=direction?u-1:v;auto& values=direction?P.B:P.F;for(auto x:*(*R)[dst]){int64_t path=int64_t((*L)[src])+1+int64_t(x.second);if(path>EXACT_LIMIT)return fail("path_sum_out_of_exact_range");values[x.first]=std::max(values[x.first],std::max<int64_t>(0,path-int64_t((*L)[goals[x.first]])));}}
+ }
+ out.matrix.assign(size_t(K)*K,0);for(auto &entry:profiles){auto&P=entry.second;for(int a=0;a<K;a++)if(P.F[a]>0)for(int b=0;b<K;b++)if(a!=b&&P.B[b]>0){auto value=std::min(P.F[a],P.B[b]);out.matrix[a*K+b]=out.matrix[b*K+a]=std::max(out.matrix[a*K+b],value);}}
+ std::vector<bool>used(K,false);int64_t wide=0;while(true){int a=-1,b=-1;int64_t best=0;for(int i=0;i<K;i++)if(!used[i])for(int j=i+1;j<K;j++)if(!used[j]&&out.matrix[i*K+j]>best){best=out.matrix[i*K+j];a=i;b=j;}if(a<0)break;wide+=best;used[a]=used[b]=true;}
+ int64_t final=std::max<int64_t>(int64_t(old_h),wide);if(!safe_sum(g,double(final)))return fail("final_g_plus_h_out_of_exact_range");
+ std::vector<COST_TYPE>matrix(out.matrix.begin(),out.matrix.end());HeuristicManager original(HeuristicType::WCG_GREEDY);auto value=original.greedyMatching(matrix,K);if(value!=wide)return fail("original_greedy_numeric_mismatch");out.h=COST_TYPE(final);out.matching=wide;out.fallback=false;out.reason="small_integer_exact";return out;
+}
+}

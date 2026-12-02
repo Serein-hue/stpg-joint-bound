@@ -1,0 +1,4 @@
+batch,better_paths,tied_paths,worse_paths,common,only_reference,only_joint,neither,common_median_ratio,gain_excluding_warehouse
+main,16,31,1,189,1,26,72,0.9935845848090181,12
+bound,6,42,0,208,0,7,73,0.9599458882030447,5
+direct,14,34,0,186,0,25,77,0.9045341076564073,11

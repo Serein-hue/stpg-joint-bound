@@ -1,0 +1,20 @@
+{
+  "overall": {
+    "igses": {
+      "solved_all": 1,
+      "cases": 8,
+      "trials": 40,
+      "mean_capped_seconds": 15.840975561691447,
+      "optimal_runs": 8
+    },
+    "path_limit": {
+      "solved_all": 4,
+      "cases": 8,
+      "trials": 40,
+      "mean_capped_seconds": 12.220300253015012,
+      "optimal_runs": 22
+    }
+  },
+  "elapsed": 327.03404543176293,
+  "conservative_core_seconds": 1308.1361858695745
+}

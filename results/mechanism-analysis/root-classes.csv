@@ -1,0 +1,4 @@
+root_class,inputs,pair_solved,joint_solved,common,joint_faster,joint_slower,median_wall_ratio,median_shared_goals,median_largest_component
+strict,33,24,24,24,22,2,0.8256745523715281,13,28
+equal,4,4,4,4,2,2,1.004063534843332,5.0,14.0
+unavailable,11,4,4,4,3,1,0.9787637518930524,,

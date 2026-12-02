@@ -1,0 +1,338 @@
+[
+  {
+    "case_id": "Paris_1_256-i14-n120-p002-s0",
+    "valid": true,
+    "vertices": 31656,
+    "topologically_visited": 31656,
+    "reference_sha256": "e11653bb0e0c20e4595e7ba646d44b68ae193dea6b4648371e3e5dc48374016f"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n120-p002-s1",
+    "valid": true,
+    "vertices": 31656,
+    "topologically_visited": 31656,
+    "reference_sha256": "5aab6591cf5cb59a92c8cea44cff88d708f3323028bcf3747a05050d723d3586"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n120-p03-s0",
+    "valid": true,
+    "vertices": 31656,
+    "topologically_visited": 31656,
+    "reference_sha256": "1523e2dde28cf13532a2ae6b4adf28efb25fe5cb09cde67e644855eac43826e3"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n120-p03-s1",
+    "valid": true,
+    "vertices": 31656,
+    "topologically_visited": 31656,
+    "reference_sha256": "5f342ef342f7390ad2fb637aeae33b11bb5a2c270395e89d1c27e321d458ab5b"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n160-p002-s0",
+    "valid": true,
+    "vertices": 42043,
+    "topologically_visited": 42043,
+    "reference_sha256": "88fe6cfc009bf9ca9f7895149b77a4199dec3e324ac576925292d063f352e156"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n160-p002-s1",
+    "valid": true,
+    "vertices": 42043,
+    "topologically_visited": 42043,
+    "reference_sha256": "a4adc371ef5672681d09a51bb38dce95a63d29b33f794aa42326f2e919c7050c"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n160-p03-s0",
+    "valid": true,
+    "vertices": 42043,
+    "topologically_visited": 42043,
+    "reference_sha256": "1cc676976149026e4476952bd29101f11a0b001cbb93f5b8e9a6bca42b48d66a"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n160-p03-s1",
+    "valid": true,
+    "vertices": 42043,
+    "topologically_visited": 42043,
+    "reference_sha256": "74ee6b546f848fb256ea700aeb712db8163916f5ffc0200d25d66c2df69d801d"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n200-p002-s0",
+    "valid": true,
+    "vertices": 54736,
+    "topologically_visited": 54736,
+    "reference_sha256": "43b1a54e29c981963bf35debb2f40ab42bbaa0412b83e87ae3aa52c22f51966d"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n200-p002-s1",
+    "valid": true,
+    "vertices": 54736,
+    "topologically_visited": 54736,
+    "reference_sha256": "bbb56ecd6217634f07c995482a08d538df71c6e0916c8cde3cc80d9b43bffd47"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n200-p03-s0",
+    "valid": true,
+    "vertices": 54736,
+    "topologically_visited": 54736,
+    "reference_sha256": "9a210ddedb61ce75d85044022e7ce6242f52bc9f12d16a2d69d4d352e98b0154"
+  },
+  {
+    "case_id": "Paris_1_256-i14-n200-p03-s1",
+    "valid": true,
+    "vertices": 54736,
+    "topologically_visited": 54736,
+    "reference_sha256": "d1d377c85d8d2d4c8ad192c86daccf7c6e7ffcb9dffa376207c2547a5951025e"
+  },
+  {
+    "case_id": "lak303d-i15-n41-p002-s0",
+    "valid": true,
+    "vertices": 10123,
+    "topologically_visited": 10123,
+    "reference_sha256": "e4a733c882f2c23b7d3fd23b5f81e3a821da02b63c4a4492eb1211ec3bd9dcf9"
+  },
+  {
+    "case_id": "lak303d-i15-n41-p002-s1",
+    "valid": true,
+    "vertices": 10123,
+    "topologically_visited": 10123,
+    "reference_sha256": "d7c3448e2c3384df60f662e92b61ad40f19516f345d27bf9aedbd24e23c9c0cd"
+  },
+  {
+    "case_id": "lak303d-i15-n41-p03-s0",
+    "valid": true,
+    "vertices": 10123,
+    "topologically_visited": 10123,
+    "reference_sha256": "de43bf67c9405301e4cb8f3a47be947b5d6f998faf08ce7ab65a08d01f4bc27e"
+  },
+  {
+    "case_id": "lak303d-i15-n41-p03-s1",
+    "valid": true,
+    "vertices": 10123,
+    "topologically_visited": 10123,
+    "reference_sha256": "5075381acb5a1ff238a64462ebc2a2037939bb827efa55a1ddca625e866e0b87"
+  },
+  {
+    "case_id": "lak303d-i15-n57-p002-s0",
+    "valid": true,
+    "vertices": 14038,
+    "topologically_visited": 14038,
+    "reference_sha256": "505fa1559879d15d4d3ffed23f8c5a78f9cb7522b9813d6833df8b15bf4b19b1"
+  },
+  {
+    "case_id": "lak303d-i15-n57-p002-s1",
+    "valid": true,
+    "vertices": 14038,
+    "topologically_visited": 14038,
+    "reference_sha256": "a5574fa7c5e107a617133aab0284705496baa872f071de0215b25bbb8644be63"
+  },
+  {
+    "case_id": "lak303d-i15-n57-p03-s0",
+    "valid": true,
+    "vertices": 14038,
+    "topologically_visited": 14038,
+    "reference_sha256": "92cf9c5372c7ec7d1d334c4a5a1182b760466ddd5f2a91fa1b549a5dce847ade"
+  },
+  {
+    "case_id": "lak303d-i15-n57-p03-s1",
+    "valid": true,
+    "vertices": 14038,
+    "topologically_visited": 14038,
+    "reference_sha256": "c9644d81befff2c88bb7eea863169db7bfd7d8a2befc4ff1a75fee82d79ffc9f"
+  },
+  {
+    "case_id": "lak303d-i15-n73-p002-s0",
+    "valid": true,
+    "vertices": 18373,
+    "topologically_visited": 18373,
+    "reference_sha256": "346de98b87991e459118100aeedfdbef24647efbcbbb57874401f3a3d2fbe5a1"
+  },
+  {
+    "case_id": "lak303d-i15-n73-p002-s1",
+    "valid": true,
+    "vertices": 18373,
+    "topologically_visited": 18373,
+    "reference_sha256": "74f749c140e61983d85090b9208aaba6597dd161ac96ba4f5465cd9eb25f056f"
+  },
+  {
+    "case_id": "lak303d-i15-n73-p03-s0",
+    "valid": true,
+    "vertices": 18373,
+    "topologically_visited": 18373,
+    "reference_sha256": "a485a45af64f4907d7852eb83da4bf17f50151a724f2a13ef0178cf59600441a"
+  },
+  {
+    "case_id": "lak303d-i15-n73-p03-s1",
+    "valid": true,
+    "vertices": 18373,
+    "topologically_visited": 18373,
+    "reference_sha256": "72d38192a9b161fc9618b24c6ec7b94e7790a1f3eb1326d493176ab743c5f936"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n60-p002-s0",
+    "valid": true,
+    "vertices": 1736,
+    "topologically_visited": 1736,
+    "reference_sha256": "c80daa2e3488cad74fb66051b6a600e627982183d7a34fdbad19fd0577791437"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n60-p002-s1",
+    "valid": true,
+    "vertices": 1736,
+    "topologically_visited": 1736,
+    "reference_sha256": "86755533ff6d458ed25b5cd4b4dd8d25362dbce6938f20ae4ee0dd63ca589863"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n60-p03-s0",
+    "valid": true,
+    "vertices": 1736,
+    "topologically_visited": 1736,
+    "reference_sha256": "c8737a08960269e8c97ed137c6136b8ce725a81199edf6c094b60c1e00e802fc"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n60-p03-s1",
+    "valid": true,
+    "vertices": 1736,
+    "topologically_visited": 1736,
+    "reference_sha256": "7ab9c5a4f2f55c6e5b41d62c79fee1b39885db3c9c6cc55960775606a2b2d83c"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n80-p002-s0",
+    "valid": true,
+    "vertices": 2313,
+    "topologically_visited": 2313,
+    "reference_sha256": "70caca70c9d38cd3a7bdf51c3f96a472fad50018627cd4701b2f4edc1a0fbdc1"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n80-p002-s1",
+    "valid": true,
+    "vertices": 2313,
+    "topologically_visited": 2313,
+    "reference_sha256": "f7e74ce565bf5b7e9b404d99124181be89a30ed7e800fa0eea71ff297957e82b"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n80-p03-s0",
+    "valid": true,
+    "vertices": 2313,
+    "topologically_visited": 2313,
+    "reference_sha256": "eeced3f134475276bd3cb42ec2ca9e607667c22ca4bc43eca441c5ce35c0500b"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n80-p03-s1",
+    "valid": true,
+    "vertices": 2313,
+    "topologically_visited": 2313,
+    "reference_sha256": "1c10d3ff20a4112da202fb3eb84190fc690963a4553f3f40cd386af052679208"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n100-p002-s0",
+    "valid": true,
+    "vertices": 2960,
+    "topologically_visited": 2960,
+    "reference_sha256": "70a1c71ceacc1f853cc5e6475ec3638190c2b11ce37a92acdeced8a263746487"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n100-p002-s1",
+    "valid": true,
+    "vertices": 2960,
+    "topologically_visited": 2960,
+    "reference_sha256": "1f0397c11b0d446f083e13c211814b7408ec16d9bdc26f6ce226a77f8ac5183d"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n100-p03-s0",
+    "valid": true,
+    "vertices": 2960,
+    "topologically_visited": 2960,
+    "reference_sha256": "054b8c726825ae2dd217ece671f6063d8de4928943ed69840c17d098d88097e2"
+  },
+  {
+    "case_id": "random-32-32-10-i16-n100-p03-s1",
+    "valid": true,
+    "vertices": 2960,
+    "topologically_visited": 2960,
+    "reference_sha256": "cda9dd7f718e3945400513e89dec84c9f0cc2d8e9c65d34dd1baa484f1949e23"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n110-p002-s0",
+    "valid": true,
+    "vertices": 10372,
+    "topologically_visited": 10372,
+    "reference_sha256": "ba52ffbfe0c91727fbcdbcd9ff7b5a4c09a7714b40592d2489f77bac7d3d12c3"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n110-p002-s1",
+    "valid": true,
+    "vertices": 10372,
+    "topologically_visited": 10372,
+    "reference_sha256": "9dc6ddd50aa091e2edd388e8e7a77477f1b8a100f0280486b27a845e6828ddda"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n110-p03-s0",
+    "valid": true,
+    "vertices": 10372,
+    "topologically_visited": 10372,
+    "reference_sha256": "0ef9e8e1be0abe0660941ebe5d487d1dd43e4c6165330f393ebf3f534e19fa80"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n110-p03-s1",
+    "valid": true,
+    "vertices": 10372,
+    "topologically_visited": 10372,
+    "reference_sha256": "f0e2b722d4f2e8ea88c4f63da9ad40e19f0374933e510d063dffca15438de32b"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n130-p002-s0",
+    "valid": true,
+    "vertices": 12439,
+    "topologically_visited": 12439,
+    "reference_sha256": "4bd8d7f463eac9c140f8149b9d8106e82a7954c1d0349ae07388d6e961e8e00d"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n130-p002-s1",
+    "valid": true,
+    "vertices": 12439,
+    "topologically_visited": 12439,
+    "reference_sha256": "dd1ffa668b112efd465da4ac1e07239ad1ef5ad5d32a17505f2292bcce320898"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n130-p03-s0",
+    "valid": true,
+    "vertices": 12439,
+    "topologically_visited": 12439,
+    "reference_sha256": "e47f1ae0e5a392b49e6874fadb5bdd27f9ff184a9a7de12d5dc39bed1fbdd0bf"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n130-p03-s1",
+    "valid": true,
+    "vertices": 12439,
+    "topologically_visited": 12439,
+    "reference_sha256": "8e8fdac34f9d85542c0d08ea206cda10b137a21a0271f679f2caab6f36ffdfde"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n150-p002-s0",
+    "valid": true,
+    "vertices": 14377,
+    "topologically_visited": 14377,
+    "reference_sha256": "6c155192df3a444027cea7e9bc6b48351fcedf6ec8feb4a749c191fe02cadbe4"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n150-p002-s1",
+    "valid": true,
+    "vertices": 14377,
+    "topologically_visited": 14377,
+    "reference_sha256": "71f171ea030f1723da57113ef75a92034bb6b2426847f16553f2624308c67b86"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n150-p03-s0",
+    "valid": true,
+    "vertices": 14377,
+    "topologically_visited": 14377,
+    "reference_sha256": "f2ea8131f0ef99c654998c748f64695c0a4958f547b0bfeab42a252bb452050d"
+  },
+  {
+    "case_id": "warehouse-10-20-10-2-1-i14-n150-p03-s1",
+    "valid": true,
+    "vertices": 14377,
+    "topologically_visited": 14377,
+    "reference_sha256": "6b1456c200ab8a28410fb3cd67f38c147feb041c9b45ceae7885bad003fc4aad"
+  }
+]

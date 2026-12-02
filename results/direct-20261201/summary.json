@@ -1,0 +1,18 @@
+{
+  "reference": {
+    "solved_both": 186,
+    "status_counts": {
+      "optimal": 373,
+      "watchdog": 203
+    },
+    "mean_capped_seconds": 7.111976776682746
+  },
+  "eligible": {
+    "solved_both": 211,
+    "status_counts": {
+      "optimal": 422,
+      "watchdog": 154
+    },
+    "mean_capped_seconds": 5.5288217139410945
+  }
+}

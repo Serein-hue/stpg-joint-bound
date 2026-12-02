@@ -1,0 +1,73 @@
+{
+  "inputs": 48,
+  "classes": [
+    {
+      "root_class": "strict",
+      "inputs": 33,
+      "pair_solved": 24,
+      "joint_solved": 24,
+      "common": 24,
+      "joint_faster": 22,
+      "joint_slower": 2,
+      "median_wall_ratio": 0.8256745523715281,
+      "median_shared_goals": 13,
+      "median_largest_component": 28
+    },
+    {
+      "root_class": "equal",
+      "inputs": 4,
+      "pair_solved": 4,
+      "joint_solved": 4,
+      "common": 4,
+      "joint_faster": 2,
+      "joint_slower": 2,
+      "median_wall_ratio": 1.004063534843332,
+      "median_shared_goals": 5.0,
+      "median_largest_component": 14.0
+    },
+    {
+      "root_class": "unavailable",
+      "inputs": 11,
+      "pair_solved": 4,
+      "joint_solved": 4,
+      "common": 4,
+      "joint_faster": 3,
+      "joint_slower": 1,
+      "median_wall_ratio": 0.9787637518930524,
+      "median_shared_goals": null,
+      "median_largest_component": null
+    }
+  ],
+  "scope": "Descriptive developer analysis; no causal inference or new selection rule",
+  "source_sha256": {
+    "root-profiles/summary.json": "2848b87cb72e5ad1a9f201f204cdbf7d3b66c0f48f65c1965b999f8fd468d3c5",
+    "strong-48/protocol.json": "3cfa9ccc2bbf535f6dbadccc21d5792e8902dbb8ed3d127649d056ddc126cfd1",
+    "strong-48/trials.jsonl": "43013ab3c5afc453da175b035ba680b74559fc9e9ecac1c3f3d7b39ee236cd32"
+  },
+  "slower_examples": [
+    {
+      "case_id": "lak303d-i15-n41-p03-s0",
+      "gap": null,
+      "pair_nodes": 0,
+      "joint_nodes": 0,
+      "pair_mean_capped_s": 0.32176007330417633,
+      "joint_mean_capped_s": 0.32405643071979284
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n110-p03-s0",
+      "gap": 0,
+      "pair_nodes": 36,
+      "joint_nodes": 36,
+      "pair_mean_capped_s": 0.2722829198464751,
+      "joint_mean_capped_s": 0.2745199231430888
+    },
+    {
+      "case_id": "random-32-32-10-i16-n80-p002-s1",
+      "gap": 0,
+      "pair_nodes": 132,
+      "joint_nodes": 98,
+      "pair_mean_capped_s": 0.1209333399310708,
+      "joint_mean_capped_s": 0.12248210329562426
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "sources": {
+    "main": {
+      "path": "experiments/2026-11-20-STPG主测试/results/trials.jsonl",
+      "sha256": "975b4caf2a77ec3d8bc515dee11ac5042d1e9aafb9199004a84cb3ac2a19ae40",
+      "rows": 1152
+    },
+    "bound": {
+      "path": "experiments/2026-11-24-STPG下界与调用消融/results/bound.jsonl.gz",
+      "sha256": "cf9341c5b69e64eea0d91bf176c09a39da7dddbd0fea042fb3e2610ef3b160b9",
+      "rows": 1152
+    },
+    "policy": {
+      "path": "experiments/2026-11-24-STPG四配置调用对照/results/full/trials.jsonl",
+      "sha256": "7d546dbba2e2a44f793bb0c36d45c32b11f90a113e25a88ab77bdcfd5f4b94a1",
+      "rows": 2304
+    }
+  },
+  "cases": 288,
+  "total_records": 4608,
+  "overall": [
+    {
+      "batch": "main",
+      "mode": "igses",
+      "cases": 288,
+      "trials": 576,
+      "solved_both": 190,
+      "mean_capped_seconds": 6.737641781474748,
+      "optimal_runs": 380,
+      "incomplete_runs": 196
+    },
+    {
+      "batch": "main",
+      "mode": "path_limit",
+      "cases": 288,
+      "trials": 576,
+      "solved_both": 215,
+      "mean_capped_seconds": 5.207346509398324,
+      "optimal_runs": 430,
+      "incomplete_runs": 146
+    },
+    {
+      "batch": "bound",
+      "mode": "pair",
+      "cases": 288,
+      "trials": 576,
+      "solved_both": 208,
+      "mean_capped_seconds": 5.718111361224954,
+      "optimal_runs": 416,
+      "incomplete_runs": 160
+    },
+    {
+      "batch": "bound",
+      "mode": "joint",
+      "cases": 288,
+      "trials": 576,
+      "solved_both": 215,
+      "mean_capped_seconds": 5.210773552955491,
+      "optimal_runs": 430,
+      "incomplete_runs": 146
+    },
+    {
+      "batch": "policy",
+      "mode": "never",
+      "cases": 288,
+      "trials": 576,
+      "solved_both": 187,
+      "mean_capped_seconds": 6.94664335568733,
+      "optimal_runs": 374,
+      "incomplete_runs": 202
+    },
+    {
+      "batch": "policy",
+      "mode": "always_eligible",
+      "cases": 288,
+      "trials": 576,
+      "solved_both": 211,
+      "mean_capped_seconds": 5.385324567530511,
+      "optimal_runs": 423,
+      "incomplete_runs": 153
+    },
+    {
+      "batch": "policy",
+      "mode": "fixed4",
+      "cases": 288,
+      "trials": 576,
+      "solved_both": 204,
+      "mean_capped_seconds": 6.088870372270725,
+      "optimal_runs": 408,
+      "incomplete_runs": 168
+    },
+    {
+      "batch": "policy",
+      "mode": "coupling",
+      "cases": 288,
+      "trials": 576,
+      "solved_both": 211,
+      "mean_capped_seconds": 5.406324644970785,
+      "optimal_runs": 423,
+      "incomplete_runs": 153
+    }
+  ],
+  "strong_pair_inputs": 48,
+  "critical_inputs": 8,
+  "statistical_unit": "case with two runs; cases correlated by map/path"
+}

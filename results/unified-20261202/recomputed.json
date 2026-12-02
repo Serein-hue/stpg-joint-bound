@@ -1,0 +1,236 @@
+{
+  "records": 2304,
+  "expected": 2304,
+  "complete_inputs": 288,
+  "summary": [
+    {
+      "scope": "all",
+      "mode": "reference",
+      "label": "原版 IGSES",
+      "inputs": 288,
+      "solved": 186,
+      "capped_mean_seconds": 7.0595459528235045,
+      "optimal_runs": 372,
+      "watchdog_runs": 204
+    },
+    {
+      "scope": "all",
+      "mode": "pair",
+      "label": "同代码成对 greedy",
+      "inputs": 288,
+      "solved": 204,
+      "capped_mean_seconds": 6.131645431066216,
+      "optimal_runs": 408,
+      "watchdog_runs": 168
+    },
+    {
+      "scope": "all",
+      "mode": "strong",
+      "label": "预算强成对整数模型",
+      "inputs": 288,
+      "solved": 175,
+      "capped_mean_seconds": 8.102362010226999,
+      "optimal_runs": 350,
+      "watchdog_runs": 226
+    },
+    {
+      "scope": "all",
+      "mode": "joint",
+      "label": "联合方向下界",
+      "inputs": 288,
+      "solved": 210,
+      "capped_mean_seconds": 5.5360995966507796,
+      "optimal_runs": 420,
+      "watchdog_runs": 156
+    },
+    {
+      "scope": "Paris_1_256",
+      "mode": "reference",
+      "label": "原版 IGSES",
+      "inputs": 72,
+      "solved": 46,
+      "capped_mean_seconds": 7.556334950042785,
+      "optimal_runs": 92,
+      "watchdog_runs": 52
+    },
+    {
+      "scope": "Paris_1_256",
+      "mode": "pair",
+      "label": "同代码成对 greedy",
+      "inputs": 72,
+      "solved": 46,
+      "capped_mean_seconds": 7.578914873017412,
+      "optimal_runs": 92,
+      "watchdog_runs": 52
+    },
+    {
+      "scope": "Paris_1_256",
+      "mode": "strong",
+      "label": "预算强成对整数模型",
+      "inputs": 72,
+      "solved": 46,
+      "capped_mean_seconds": 7.906508722859952,
+      "optimal_runs": 92,
+      "watchdog_runs": 52
+    },
+    {
+      "scope": "Paris_1_256",
+      "mode": "joint",
+      "label": "联合方向下界",
+      "inputs": 72,
+      "solved": 46,
+      "capped_mean_seconds": 7.493466062911062,
+      "optimal_runs": 92,
+      "watchdog_runs": 52
+    },
+    {
+      "scope": "lak303d",
+      "mode": "reference",
+      "label": "原版 IGSES",
+      "inputs": 72,
+      "solved": 48,
+      "capped_mean_seconds": 6.850822699036346,
+      "optimal_runs": 96,
+      "watchdog_runs": 48
+    },
+    {
+      "scope": "lak303d",
+      "mode": "pair",
+      "label": "同代码成对 greedy",
+      "inputs": 72,
+      "solved": 54,
+      "capped_mean_seconds": 5.503412211533739,
+      "optimal_runs": 108,
+      "watchdog_runs": 36
+    },
+    {
+      "scope": "lak303d",
+      "mode": "strong",
+      "label": "预算强成对整数模型",
+      "inputs": 72,
+      "solved": 47,
+      "capped_mean_seconds": 7.451897224695939,
+      "optimal_runs": 94,
+      "watchdog_runs": 50
+    },
+    {
+      "scope": "lak303d",
+      "mode": "joint",
+      "label": "联合方向下界",
+      "inputs": 72,
+      "solved": 54,
+      "capped_mean_seconds": 5.21929957319258,
+      "optimal_runs": 108,
+      "watchdog_runs": 36
+    },
+    {
+      "scope": "random-32-32-10",
+      "mode": "reference",
+      "label": "原版 IGSES",
+      "inputs": 72,
+      "solved": 45,
+      "capped_mean_seconds": 6.819661877700128,
+      "optimal_runs": 90,
+      "watchdog_runs": 54
+    },
+    {
+      "scope": "random-32-32-10",
+      "mode": "pair",
+      "label": "同代码成对 greedy",
+      "inputs": 72,
+      "solved": 48,
+      "capped_mean_seconds": 6.257143443398592,
+      "optimal_runs": 96,
+      "watchdog_runs": 48
+    },
+    {
+      "scope": "random-32-32-10",
+      "mode": "strong",
+      "label": "预算强成对整数模型",
+      "inputs": 72,
+      "solved": 37,
+      "capped_mean_seconds": 8.957225013407879,
+      "optimal_runs": 74,
+      "watchdog_runs": 70
+    },
+    {
+      "scope": "random-32-32-10",
+      "mode": "joint",
+      "label": "联合方向下界",
+      "inputs": 72,
+      "solved": 49,
+      "capped_mean_seconds": 5.97527725653102,
+      "optimal_runs": 98,
+      "watchdog_runs": 46
+    },
+    {
+      "scope": "warehouse-10-20-10-2-1",
+      "mode": "reference",
+      "label": "原版 IGSES",
+      "inputs": 72,
+      "solved": 47,
+      "capped_mean_seconds": 7.01136428451476,
+      "optimal_runs": 94,
+      "watchdog_runs": 50
+    },
+    {
+      "scope": "warehouse-10-20-10-2-1",
+      "mode": "pair",
+      "label": "同代码成对 greedy",
+      "inputs": 72,
+      "solved": 56,
+      "capped_mean_seconds": 5.187111196315123,
+      "optimal_runs": 112,
+      "watchdog_runs": 32
+    },
+    {
+      "scope": "warehouse-10-20-10-2-1",
+      "mode": "strong",
+      "label": "预算强成对整数模型",
+      "inputs": 72,
+      "solved": 45,
+      "capped_mean_seconds": 8.093817079944225,
+      "optimal_runs": 90,
+      "watchdog_runs": 54
+    },
+    {
+      "scope": "warehouse-10-20-10-2-1",
+      "mode": "joint",
+      "label": "联合方向下界",
+      "inputs": 72,
+      "solved": 61,
+      "capped_mean_seconds": 3.456355493968456,
+      "optimal_runs": 122,
+      "watchdog_runs": 22
+    }
+  ],
+  "paired": [
+    {
+      "control": "reference",
+      "outcomes": {
+        "both": 186,
+        "neither": 78,
+        "joint_only": 24
+      },
+      "common_median_wall_ratio": 0.9445252099235821
+    },
+    {
+      "control": "pair",
+      "outcomes": {
+        "both": 204,
+        "neither": 78,
+        "joint_only": 6
+      },
+      "common_median_wall_ratio": 0.9080611643762834
+    },
+    {
+      "control": "strong",
+      "outcomes": {
+        "both": 175,
+        "neither": 78,
+        "joint_only": 35
+      },
+      "common_median_wall_ratio": 0.3969876396314133
+    }
+  ]
+}

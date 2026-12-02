@@ -1,0 +1,27 @@
+{
+  "overall": {
+    "pair": {
+      "solved_all": 32,
+      "cases": 48,
+      "trials": 96,
+      "mean_capped_seconds": 6.736496263416484,
+      "optimal_runs": 64
+    },
+    "strong": {
+      "solved_all": 27,
+      "cases": 48,
+      "trials": 96,
+      "mean_capped_seconds": 8.762065511177449,
+      "optimal_runs": 54
+    },
+    "joint": {
+      "solved_all": 32,
+      "cases": 48,
+      "trials": 96,
+      "mean_capped_seconds": 6.366472752978249,
+      "optimal_runs": 64
+    }
+  },
+  "elapsed": 734.4347198884934,
+  "conservative_core_seconds": 2937.7388823106885
+}

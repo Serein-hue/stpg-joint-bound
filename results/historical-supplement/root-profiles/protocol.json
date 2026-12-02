@@ -1,0 +1,9 @@
+{
+  "inputs": "strong-pair-48.json",
+  "binary": "capture-build/search-capture",
+  "metadata": "capture-build/metadata.json",
+  "root_test": "parent absent or parent.graph absent (author dummy parent)",
+  "capture_limit_seconds": 16,
+  "model_limits_seconds": 2,
+  "invalid_prior_capture": "root-profiles-instrumentation-v1; excluded from scientific conclusions"
+}

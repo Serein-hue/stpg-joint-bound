@@ -1,0 +1,17 @@
+batch,mode,label,inputs,repeats,solved_all,mean_capped_seconds,source
+main,igses,Reference IGSES,288,2,190,6.737641781474748,analysis/overall.csv
+main,path_limit,Full method (coupling),288,2,215,5.207346509398324,analysis/overall.csv
+bound,pair,Same-code pair greedy,288,2,208,5.718111361224954,analysis/overall.csv
+bound,joint,Joint (eligible),288,2,215,5.210773552955491,analysis/overall.csv
+policy,never,Never invoke,288,2,187,6.94664335568733,analysis/overall.csv
+policy,always_eligible,Invoke when eligible,288,2,211,5.385324567530511,analysis/overall.csv
+policy,fixed4,Invoke every fourth eligible node,288,2,204,6.088870372270725,analysis/overall.csv
+policy,coupling,Invoke by coupling,288,2,211,5.406324644970785,analysis/overall.csv
+strong-48,pair,Same-code pair greedy,48,2,32,6.736496263416484,server-results/strong-48/trials.jsonl
+strong-48,strong,Budgeted pair MILP,48,2,27,8.762065511177449,server-results/strong-48/trials.jsonl
+strong-48,joint,Joint (eligible),48,2,32,6.366472752978249,server-results/strong-48/trials.jsonl
+newmaps,igses,Reference IGSES,42,3,18,9.563991913409343,server-results/newmaps/trials.jsonl
+newmaps,pair,Same-code pair greedy,42,3,19,9.202620753264497,server-results/newmaps/trials.jsonl
+newmaps,joint,Joint (eligible),42,3,19,8.983962496432165,server-results/newmaps/trials.jsonl
+critical,igses,Reference IGSES,8,5,1,15.840975561691447,server-results/critical/trials.jsonl
+critical,path_limit,Original full method (coupling),8,5,4,12.220300253015012,server-results/critical/trials.jsonl

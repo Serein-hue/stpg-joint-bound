@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://movingai.com/benchmarks/mapf/maze-32-32-2.map.zip",
+    "file": "maze-32-32-2.map.zip",
+    "sha256": "2f2e53860989f74dbfc97c3caa094d8d3acc80e1c17f4bd38416aaec22c19320",
+    "bytes": 355
+  },
+  {
+    "url": "https://movingai.com/benchmarks/mapf/maze-32-32-2.map-scen-random.zip",
+    "file": "maze-32-32-2.map-scen-random.zip",
+    "sha256": "c9cce10ffe931140d6c9a9a82e1b5c3d087365dd91249b5322eaed6771d91f92",
+    "bytes": 85549
+  }
+]

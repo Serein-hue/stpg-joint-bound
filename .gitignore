@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+build/
+outputs/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+paper/*.aux
+paper/*.log
+paper/*.blg
+paper/*.out
+*.tar.gz
+*.zip

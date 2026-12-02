@@ -1,0 +1,601 @@
+{
+  "cases": 48,
+  "rows": [
+    {
+      "case_id": "Paris_1_256-i14-n120-p002-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.8237797114998102,
+      "timeout": false,
+      "pair_value": 12,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 13
+      },
+      "groups": 59,
+      "gap": 1
+    },
+    {
+      "case_id": "Paris_1_256-i14-n120-p002-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.7752175461500883,
+      "timeout": false,
+      "pair_value": 12,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 13
+      },
+      "groups": 59,
+      "gap": 1
+    },
+    {
+      "case_id": "Paris_1_256-i14-n120-p03-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.7737434674054384,
+      "timeout": false,
+      "pair_value": 18,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 19
+      },
+      "groups": 62,
+      "gap": 1
+    },
+    {
+      "case_id": "Paris_1_256-i14-n120-p03-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.8245433382689953,
+      "timeout": false,
+      "pair_value": 25,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 31
+      },
+      "groups": 101,
+      "gap": 6
+    },
+    {
+      "case_id": "Paris_1_256-i14-n160-p002-s0",
+      "capture_exit": 44,
+      "capture_seconds": 1.3250559512525797,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "Paris_1_256-i14-n160-p002-s1",
+      "capture_exit": 44,
+      "capture_seconds": 1.3271688874810934,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "Paris_1_256-i14-n160-p03-s0",
+      "capture_exit": 44,
+      "capture_seconds": 1.3271564934402704,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "Paris_1_256-i14-n160-p03-s1",
+      "capture_exit": 44,
+      "capture_seconds": 1.327315455302596,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "Paris_1_256-i14-n200-p002-s0",
+      "capture_exit": 44,
+      "capture_seconds": 2.1798374596983194,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "Paris_1_256-i14-n200-p002-s1",
+      "capture_exit": 44,
+      "capture_seconds": 2.1794112361967564,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "Paris_1_256-i14-n200-p03-s0",
+      "capture_exit": 44,
+      "capture_seconds": 2.17976925522089,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "Paris_1_256-i14-n200-p03-s1",
+      "capture_exit": 44,
+      "capture_seconds": 2.179465614259243,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "lak303d-i15-n41-p002-s0",
+      "capture_exit": 0,
+      "capture_seconds": 0.2739519886672497,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "lak303d-i15-n41-p002-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.22367426753044128,
+      "timeout": false,
+      "pair_value": 2,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 2
+      },
+      "groups": 45,
+      "gap": 0
+    },
+    {
+      "case_id": "lak303d-i15-n41-p03-s0",
+      "capture_exit": 0,
+      "capture_seconds": 0.2726412005722523,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "lak303d-i15-n41-p03-s1",
+      "capture_exit": 0,
+      "capture_seconds": 0.2738667782396078,
+      "timeout": false,
+      "unavailable": "No certified indexed profile was reached within capture protocol"
+    },
+    {
+      "case_id": "lak303d-i15-n57-p002-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.4243291113525629,
+      "timeout": false,
+      "pair_value": 21,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 34
+      },
+      "groups": 56,
+      "gap": 13
+    },
+    {
+      "case_id": "lak303d-i15-n57-p002-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.42368630319833755,
+      "timeout": false,
+      "pair_value": 15,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 17
+      },
+      "groups": 56,
+      "gap": 2
+    },
+    {
+      "case_id": "lak303d-i15-n57-p03-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.42283896170556545,
+      "timeout": false,
+      "pair_value": 20,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 26
+      },
+      "groups": 68,
+      "gap": 6
+    },
+    {
+      "case_id": "lak303d-i15-n57-p03-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.42274773493409157,
+      "timeout": false,
+      "pair_value": 13,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 15
+      },
+      "groups": 52,
+      "gap": 2
+    },
+    {
+      "case_id": "lak303d-i15-n73-p002-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.6734516229480505,
+      "timeout": false,
+      "pair_value": 25,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 38
+      },
+      "groups": 100,
+      "gap": 13
+    },
+    {
+      "case_id": "lak303d-i15-n73-p002-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.6734060049057007,
+      "timeout": false,
+      "pair_value": 16,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 17
+      },
+      "groups": 94,
+      "gap": 1
+    },
+    {
+      "case_id": "lak303d-i15-n73-p03-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.673526331782341,
+      "timeout": false,
+      "pair_value": 23,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 28
+      },
+      "groups": 96,
+      "gap": 5
+    },
+    {
+      "case_id": "lak303d-i15-n73-p03-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.6735481042414904,
+      "timeout": false,
+      "pair_value": 30,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 49
+      },
+      "groups": 109,
+      "gap": 19
+    },
+    {
+      "case_id": "random-32-32-10-i16-n60-p002-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.03933701664209366,
+      "timeout": false,
+      "pair_value": 17,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 19
+      },
+      "groups": 18,
+      "gap": 2
+    },
+    {
+      "case_id": "random-32-32-10-i16-n60-p002-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.03915594890713692,
+      "timeout": false,
+      "pair_value": 7,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 10
+      },
+      "groups": 13,
+      "gap": 3
+    },
+    {
+      "case_id": "random-32-32-10-i16-n60-p03-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.039222078397870064,
+      "timeout": false,
+      "pair_value": 15,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 18
+      },
+      "groups": 21,
+      "gap": 3
+    },
+    {
+      "case_id": "random-32-32-10-i16-n60-p03-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.03939984738826752,
+      "timeout": false,
+      "pair_value": 31,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 33
+      },
+      "groups": 25,
+      "gap": 2
+    },
+    {
+      "case_id": "random-32-32-10-i16-n80-p002-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.07110290601849556,
+      "timeout": false,
+      "pair_value": 25,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 26
+      },
+      "groups": 42,
+      "gap": 1
+    },
+    {
+      "case_id": "random-32-32-10-i16-n80-p002-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.07130325585603714,
+      "timeout": false,
+      "pair_value": 17,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 17
+      },
+      "groups": 32,
+      "gap": 0
+    },
+    {
+      "case_id": "random-32-32-10-i16-n80-p03-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.07146548666059971,
+      "timeout": false,
+      "pair_value": 43,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 50
+      },
+      "groups": 62,
+      "gap": 7
+    },
+    {
+      "case_id": "random-32-32-10-i16-n80-p03-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.07090968824923038,
+      "timeout": false,
+      "pair_value": 33,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 37
+      },
+      "groups": 45,
+      "gap": 4
+    },
+    {
+      "case_id": "random-32-32-10-i16-n100-p002-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.0712728314101696,
+      "timeout": false,
+      "pair_value": 28,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 35
+      },
+      "groups": 60,
+      "gap": 7
+    },
+    {
+      "case_id": "random-32-32-10-i16-n100-p002-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.07094803638756275,
+      "timeout": false,
+      "pair_value": 39,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 46
+      },
+      "groups": 68,
+      "gap": 7
+    },
+    {
+      "case_id": "random-32-32-10-i16-n100-p03-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.07105239853262901,
+      "timeout": false,
+      "pair_value": 53,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 62
+      },
+      "groups": 96,
+      "gap": 9
+    },
+    {
+      "case_id": "random-32-32-10-i16-n100-p03-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.07142688892781734,
+      "timeout": false,
+      "pair_value": 49,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 59
+      },
+      "groups": 91,
+      "gap": 10
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n110-p002-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.17062370665371418,
+      "timeout": false,
+      "pair_value": 14,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 15
+      },
+      "groups": 11,
+      "gap": 1
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n110-p002-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.172671876847744,
+      "timeout": false,
+      "pair_value": 18,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 19
+      },
+      "groups": 11,
+      "gap": 1
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n110-p03-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.17271829955279827,
+      "timeout": false,
+      "pair_value": 22,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 22
+      },
+      "groups": 12,
+      "gap": 0
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n110-p03-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.17258466966450214,
+      "timeout": false,
+      "pair_value": 35,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 52
+      },
+      "groups": 19,
+      "gap": 17
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n130-p002-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.22274042665958405,
+      "timeout": false,
+      "pair_value": 22,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 28
+      },
+      "groups": 22,
+      "gap": 6
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n130-p002-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.22249463014304638,
+      "timeout": false,
+      "pair_value": 10,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 10
+      },
+      "groups": 17,
+      "gap": 0
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n130-p03-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.223004050552845,
+      "timeout": false,
+      "pair_value": 50,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 64
+      },
+      "groups": 34,
+      "gap": 14
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n130-p03-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.22256091609597206,
+      "timeout": false,
+      "pair_value": 26,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 27
+      },
+      "groups": 28,
+      "gap": 1
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n150-p002-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.323195269331336,
+      "timeout": false,
+      "pair_value": 34,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 40
+      },
+      "groups": 28,
+      "gap": 6
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n150-p002-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.32283372804522514,
+      "timeout": false,
+      "pair_value": 14,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 16
+      },
+      "groups": 18,
+      "gap": 2
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n150-p03-s0",
+      "capture_exit": 42,
+      "capture_seconds": 0.32303612492978573,
+      "timeout": false,
+      "pair_value": 35,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 41
+      },
+      "groups": 32,
+      "gap": 6
+    },
+    {
+      "case_id": "warehouse-10-20-10-2-1-i14-n150-p03-s1",
+      "capture_exit": 42,
+      "capture_seconds": 0.32253800705075264,
+      "timeout": false,
+      "pair_value": 30,
+      "pair_status": 0,
+      "joint": {
+        "status": 0,
+        "value": 34
+      },
+      "groups": 33,
+      "gap": 4
+    }
+  ],
+  "note": "Profiles captured at first certified indexed evaluation; rejected roots are explicitly unavailable"
+}

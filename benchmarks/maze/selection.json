@@ -1,0 +1,25 @@
+{
+  "map": "maze-32-32-2",
+  "scenarios": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "robots": [
+    40,
+    60
+  ],
+  "probabilities": [
+    0.002,
+    0.01,
+    0.03
+  ],
+  "snapshots": 2,
+  "root_seed": 20261202,
+  "path_seconds": 60,
+  "expected": 48,
+  "no_replacement": true,
+  "generator_sha256": "924fe579ba5d0d2e797045df2d07f434e7012114690993eb23f9ba6835d70a41",
+  "pbs_sha256": "a53994d3515af1af53430572ae4eaa085c751bce1e3c6341235bcfddce79cf57"
+}

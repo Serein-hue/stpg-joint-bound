@@ -1,0 +1,37 @@
+{
+  "overall": {
+    "reference": {
+      "solved_both": 186,
+      "status_counts": {
+        "optimal": 372,
+        "watchdog": 204
+      },
+      "mean_capped_seconds": 7.0595459528235045
+    },
+    "pair": {
+      "solved_both": 204,
+      "status_counts": {
+        "optimal": 408,
+        "watchdog": 168
+      },
+      "mean_capped_seconds": 6.131645431066216
+    },
+    "strong": {
+      "solved_both": 175,
+      "status_counts": {
+        "optimal": 350,
+        "watchdog": 226
+      },
+      "mean_capped_seconds": 8.102362010226999
+    },
+    "joint": {
+      "solved_both": 210,
+      "status_counts": {
+        "optimal": 420,
+        "watchdog": 156
+      },
+      "mean_capped_seconds": 5.5360995966507796
+    }
+  },
+  "elapsed_seconds": 1313.628246176988
+}

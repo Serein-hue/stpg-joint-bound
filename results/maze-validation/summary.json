@@ -1,0 +1,20 @@
+{
+  "reference": {
+    "inputs": 30,
+    "solved_all": 0,
+    "trials": 90,
+    "mean_capped_seconds": 16.0
+  },
+  "pair": {
+    "inputs": 30,
+    "solved_all": 0,
+    "trials": 90,
+    "mean_capped_seconds": 16.0
+  },
+  "joint": {
+    "inputs": 30,
+    "solved_all": 0,
+    "trials": 90,
+    "mean_capped_seconds": 16.0
+  }
+}

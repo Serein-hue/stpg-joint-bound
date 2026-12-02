@@ -1,0 +1,20 @@
+{
+  "full": {
+    "inputs": 48,
+    "solved_all": 32,
+    "trials": 96,
+    "mean_capped_seconds": 6.438471638713963
+  },
+  "no_zero_screen": {
+    "inputs": 48,
+    "solved_all": 30,
+    "trials": 96,
+    "mean_capped_seconds": 8.296874491556082
+  },
+  "no_cut": {
+    "inputs": 48,
+    "solved_all": 32,
+    "trials": 96,
+    "mean_capped_seconds": 6.469203024442929
+  }
+}
