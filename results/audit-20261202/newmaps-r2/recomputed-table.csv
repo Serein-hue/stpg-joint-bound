@@ -1,0 +1,4 @@
+stage,mode,inputs,repeats,solved_all,successful_runs,trials,mean_capped_seconds
+newmaps-r2,reference,84,2,33,66,168,9.872790503470847
+newmaps-r2,pair,84,2,33,66,168,9.796751357459774
+newmaps-r2,joint,84,2,33,66,168,9.781796731165654

@@ -1,0 +1,13 @@
+{
+  "source_sha256": "0720472af19932da4a8d492da20f38114c035139315f26e24a5a90e0bfaf0fce",
+  "ids": [
+    "random-32-32-10-i18-n100-p002-s1",
+    "Paris_1_256-i22-n160-p03-s1",
+    "random-32-32-10-i18-n80-p002-s1",
+    "lak303d-i15-n57-p002-s0",
+    "warehouse-10-20-10-2-1-i24-n130-p002-s1",
+    "lak303d-i20-n57-p002-s0",
+    "warehouse-10-20-10-2-1-i22-n150-p01-s1"
+  ],
+  "rule": "any of four modes has a successful 12-16s run; SHA256(case_id) order; at most 12"
+}

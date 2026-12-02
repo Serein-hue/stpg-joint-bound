@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "9c747efff2b5682ed76f44a2e6348eb7037af1795cc9ad47c450b04d73f8b20c",
+  "verified_members": 4309,
+  "stages": {
+    "external-gses": {
+      "gses": {
+        "solved_all": 77,
+        "mean_capped_seconds": 12.727345486249154
+      },
+      "reference": {
+        "solved_all": 186,
+        "mean_capped_seconds": 7.032686879628778
+      },
+      "joint": {
+        "solved_all": 210,
+        "mean_capped_seconds": 5.5160942624950415
+      }
+    },
+    "critical-final": {
+      "reference": {
+        "solved_all": 6,
+        "mean_capped_seconds": 10.131165369706494
+      },
+      "joint": {
+        "solved_all": 7,
+        "mean_capped_seconds": 5.737418746895024
+      }
+    },
+    "newmaps-r2": {
+      "reference": {
+        "solved_all": 33,
+        "mean_capped_seconds": 9.872790503470847
+      },
+      "pair": {
+        "solved_all": 33,
+        "mean_capped_seconds": 9.796751357459774
+      },
+      "joint": {
+        "solved_all": 33,
+        "mean_capped_seconds": 9.781796731165654
+      }
+    }
+  },
+  "coverage": "archive member hashes, complete record counts, saved validation flags, successful costs and aggregates; no independent full graph revalidation"
+}

@@ -1,0 +1,9 @@
+map,mode,inputs,solved_all,mean_capped_seconds
+Paris_1_256,reference,1,1,11.301581406593323
+Paris_1_256,joint,1,1,12.247193431481719
+lak303d,reference,2,1,14.303332969918847
+lak303d,joint,2,2,5.376506652869284
+random-32-32-10,reference,2,2,5.952272434905171
+random-32-32-10,joint,2,2,6.555073801241815
+warehouse-10-20-10-2-1,reference,2,2,9.552682685852051
+warehouse-10-20-10-2-1,joint,2,2,2.025788444280624

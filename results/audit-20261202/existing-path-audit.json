@@ -1,0 +1,1800 @@
+{
+  "random-room": [
+    {
+      "file": "random-32-32-20-i1-n40.path",
+      "sha256": "06a8674ca784395b21ce5c3d4e8360fb0c4586b8665559879cffb0658ce57dfe",
+      "agents": 40,
+      "counts": {
+        "vertex": 0,
+        "following": 50,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            24,
+            14
+          ],
+          "loc": [
+            27,
+            27
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            31,
+            36
+          ],
+          "loc": [
+            13,
+            16
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            1,
+            6
+          ],
+          "loc": [
+            29,
+            22
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            24,
+            14
+          ],
+          "loc": [
+            27,
+            26
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            18,
+            21
+          ],
+          "loc": [
+            15,
+            5
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            31,
+            36
+          ],
+          "loc": [
+            12,
+            16
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            31,
+            36
+          ],
+          "loc": [
+            12,
+            17
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            30,
+            14
+          ],
+          "loc": [
+            27,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "file": "random-32-32-20-i1-n60.path",
+      "sha256": "13a7e8e81b0b5c0b58cd929d0a7984325ee4d33608a79650cea3a3f642e2cd4b",
+      "agents": 60,
+      "counts": {
+        "vertex": 0,
+        "following": 143,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            32,
+            13
+          ],
+          "loc": [
+            27,
+            4
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            24,
+            14
+          ],
+          "loc": [
+            27,
+            27
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            31,
+            36
+          ],
+          "loc": [
+            13,
+            16
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            57,
+            45
+          ],
+          "loc": [
+            5,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            6,
+            49
+          ],
+          "loc": [
+            30,
+            23
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            15,
+            59
+          ],
+          "loc": [
+            9,
+            0
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            32,
+            13
+          ],
+          "loc": [
+            26,
+            4
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            24,
+            14
+          ],
+          "loc": [
+            27,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "file": "random-32-32-20-i2-n40.path",
+      "sha256": "1a34956c25c3cc019bd0672547cd1b2dea4a535b8416d1bac267fbec9a45cdea",
+      "agents": 40,
+      "counts": {
+        "vertex": 0,
+        "following": 43,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            23,
+            22
+          ],
+          "loc": [
+            6,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            20,
+            33
+          ],
+          "loc": [
+            22,
+            11
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            20,
+            10
+          ],
+          "loc": [
+            22,
+            10
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            26,
+            20
+          ],
+          "loc": [
+            22,
+            9
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            10,
+            0
+          ],
+          "loc": [
+            22,
+            10
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            37,
+            14
+          ],
+          "loc": [
+            13,
+            11
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            25,
+            20
+          ],
+          "loc": [
+            22,
+            8
+          ]
+        },
+        {
+          "type": "following",
+          "t": 5,
+          "agents": [
+            10,
+            0
+          ],
+          "loc": [
+            21,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "file": "random-32-32-20-i2-n60.path",
+      "sha256": "eeb7edded360e246c7c485cfd1ce09985d1a3feaa1da43d778cf7cd1f7f100eb",
+      "agents": 60,
+      "counts": {
+        "vertex": 0,
+        "following": 135,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            23,
+            22
+          ],
+          "loc": [
+            6,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            20,
+            33
+          ],
+          "loc": [
+            22,
+            11
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            42,
+            34
+          ],
+          "loc": [
+            16,
+            7
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            50,
+            38
+          ],
+          "loc": [
+            26,
+            18
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            51,
+            37
+          ],
+          "loc": [
+            13,
+            12
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            50,
+            38
+          ],
+          "loc": [
+            26,
+            17
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            2,
+            58
+          ],
+          "loc": [
+            6,
+            2
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            20,
+            10
+          ],
+          "loc": [
+            22,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "file": "room-32-32-4-i1-n40.path",
+      "sha256": "45b0029a38f3d08ec6d52644b57e885004645e0575695d9fa03ddf0173ed8814",
+      "agents": 40,
+      "counts": {
+        "vertex": 0,
+        "following": 161,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            39,
+            15
+          ],
+          "loc": [
+            3,
+            15
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            22,
+            26
+          ],
+          "loc": [
+            14,
+            26
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            39,
+            15
+          ],
+          "loc": [
+            3,
+            14
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            0,
+            20
+          ],
+          "loc": [
+            13,
+            21
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            22,
+            26
+          ],
+          "loc": [
+            14,
+            27
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            6,
+            4
+          ],
+          "loc": [
+            25,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            15,
+            5
+          ],
+          "loc": [
+            3,
+            14
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            36,
+            10
+          ],
+          "loc": [
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "file": "room-32-32-4-i1-n60.path",
+      "sha256": "9377f46e0120da5d365a95d0fc0cadf0c3506826fa064e31ff7fc436e8a1ade0",
+      "agents": 60,
+      "counts": {
+        "vertex": 0,
+        "following": 272,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            50,
+            11
+          ],
+          "loc": [
+            29,
+            18
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            5,
+            15
+          ],
+          "loc": [
+            2,
+            14
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            22,
+            26
+          ],
+          "loc": [
+            14,
+            26
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            19,
+            56
+          ],
+          "loc": [
+            13,
+            15
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            52,
+            10
+          ],
+          "loc": [
+            6,
+            14
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            50,
+            11
+          ],
+          "loc": [
+            28,
+            18
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            0,
+            20
+          ],
+          "loc": [
+            13,
+            21
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            10,
+            36
+          ],
+          "loc": [
+            5,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "file": "room-32-32-4-i2-n40.path",
+      "sha256": "77482c44131f192f8d450ae18972188a767ed46c50a1e756d8a694cb927a0549",
+      "agents": 40,
+      "counts": {
+        "vertex": 0,
+        "following": 125,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            29,
+            24
+          ],
+          "loc": [
+            31,
+            20
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            15,
+            25
+          ],
+          "loc": [
+            21,
+            26
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            8,
+            6
+          ],
+          "loc": [
+            23,
+            30
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            29,
+            24
+          ],
+          "loc": [
+            31,
+            19
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            15,
+            25
+          ],
+          "loc": [
+            21,
+            27
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            6,
+            11
+          ],
+          "loc": [
+            23,
+            30
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            6,
+            11
+          ],
+          "loc": [
+            23,
+            29
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            5,
+            17
+          ],
+          "loc": [
+            25,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "file": "room-32-32-4-i2-n60.path",
+      "sha256": "871bb13d329c6fce40eb255142ecb0ca8df51804ec89720c58fe3e1b9fd4a869",
+      "agents": 60,
+      "counts": {
+        "vertex": 0,
+        "following": 258,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            55,
+            0
+          ],
+          "loc": [
+            6,
+            3
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            15,
+            25
+          ],
+          "loc": [
+            21,
+            26
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            24,
+            29
+          ],
+          "loc": [
+            31,
+            21
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            16,
+            48
+          ],
+          "loc": [
+            13,
+            22
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            59,
+            54
+          ],
+          "loc": [
+            14,
+            11
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            8,
+            11
+          ],
+          "loc": [
+            23,
+            30
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            43,
+            23
+          ],
+          "loc": [
+            13,
+            7
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            15,
+            25
+          ],
+          "loc": [
+            21,
+            27
+          ]
+        }
+      ]
+    }
+  ],
+  "maze": [
+    {
+      "file": "maze-32-32-2-i1-n40.path",
+      "sha256": "de6cfd57edd8c52fad4f4e40c239038dbd42d0f672ad0edeed4a9bed32c874c3",
+      "agents": 40,
+      "counts": {
+        "vertex": 0,
+        "following": 291,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            32,
+            31
+          ],
+          "loc": [
+            16,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            35,
+            5
+          ],
+          "loc": [
+            29,
+            12
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            32,
+            31
+          ],
+          "loc": [
+            17,
+            24
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            35,
+            5
+          ],
+          "loc": [
+            29,
+            13
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            32,
+            31
+          ],
+          "loc": [
+            17,
+            23
+          ]
+        },
+        {
+          "type": "following",
+          "t": 7,
+          "agents": [
+            35,
+            5
+          ],
+          "loc": [
+            31,
+            14
+          ]
+        },
+        {
+          "type": "following",
+          "t": 7,
+          "agents": [
+            32,
+            31
+          ],
+          "loc": [
+            16,
+            21
+          ]
+        },
+        {
+          "type": "following",
+          "t": 7,
+          "agents": [
+            24,
+            33
+          ],
+          "loc": [
+            25,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "file": "maze-32-32-2-i1-n60.path",
+      "sha256": "90c4238b6074edda39ecffa84d9d3d42c307b11968b25707267e163c3d4ba9fe",
+      "agents": 60,
+      "counts": {
+        "vertex": 0,
+        "following": 952,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            32,
+            31
+          ],
+          "loc": [
+            16,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            25,
+            43
+          ],
+          "loc": [
+            31,
+            3
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            51,
+            45
+          ],
+          "loc": [
+            5,
+            31
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            59,
+            48
+          ],
+          "loc": [
+            11,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            44,
+            8
+          ],
+          "loc": [
+            16,
+            19
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            41,
+            20
+          ],
+          "loc": [
+            8,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            31,
+            32
+          ],
+          "loc": [
+            16,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            25,
+            43
+          ],
+          "loc": [
+            31,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "file": "maze-32-32-2-i2-n40.path",
+      "sha256": "09e7b8b4f91793f891d7a1dc12014fa4bb63e4f42a9a4b396b25ba817f9ccb28",
+      "agents": 40,
+      "counts": {
+        "vertex": 0,
+        "following": 485,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            19,
+            8
+          ],
+          "loc": [
+            8,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            27,
+            26
+          ],
+          "loc": [
+            15,
+            2
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            7,
+            5
+          ],
+          "loc": [
+            10,
+            19
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            27,
+            26
+          ],
+          "loc": [
+            14,
+            2
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            12,
+            32
+          ],
+          "loc": [
+            22,
+            17
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            7,
+            5
+          ],
+          "loc": [
+            9,
+            19
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            18,
+            7
+          ],
+          "loc": [
+            8,
+            19
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            25,
+            15
+          ],
+          "loc": [
+            23,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "file": "maze-32-32-2-i2-n60.path",
+      "sha256": "2f63a0f0fea2fc03360ffb085da4b77182d778a38c48a5a9145298ba0e3ece4f",
+      "agents": 60,
+      "counts": {
+        "vertex": 0,
+        "following": 710,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            19,
+            8
+          ],
+          "loc": [
+            8,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            15,
+            25
+          ],
+          "loc": [
+            22,
+            29
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            27,
+            26
+          ],
+          "loc": [
+            15,
+            2
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            54,
+            32
+          ],
+          "loc": [
+            22,
+            16
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            31,
+            41
+          ],
+          "loc": [
+            14,
+            6
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            22,
+            57
+          ],
+          "loc": [
+            18,
+            28
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            19,
+            8
+          ],
+          "loc": [
+            9,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            15,
+            25
+          ],
+          "loc": [
+            22,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "file": "maze-32-32-2-i3-n40.path",
+      "sha256": "d0dcd41b1e1ec6c96ba3f2462b2741216ae4256e5abc2559f349d012ad3bc6ae",
+      "agents": 40,
+      "counts": {
+        "vertex": 0,
+        "following": 416,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            6,
+            8
+          ],
+          "loc": [
+            10,
+            10
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            19,
+            12
+          ],
+          "loc": [
+            23,
+            8
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            15,
+            21
+          ],
+          "loc": [
+            7,
+            8
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            33,
+            8
+          ],
+          "loc": [
+            11,
+            10
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            19,
+            12
+          ],
+          "loc": [
+            24,
+            8
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            15,
+            21
+          ],
+          "loc": [
+            7,
+            9
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            33,
+            8
+          ],
+          "loc": [
+            11,
+            9
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            19,
+            12
+          ],
+          "loc": [
+            25,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "file": "maze-32-32-2-i3-n60.path",
+      "sha256": "586732e3360ed114e757a353c72694799d3249377eaef0d9bf7334f9c6fa68d6",
+      "agents": 60,
+      "counts": {
+        "vertex": 0,
+        "following": 893,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            49,
+            2
+          ],
+          "loc": [
+            14,
+            13
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            6,
+            8
+          ],
+          "loc": [
+            10,
+            10
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            38,
+            24
+          ],
+          "loc": [
+            23,
+            6
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            8,
+            33
+          ],
+          "loc": [
+            10,
+            11
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            0,
+            42
+          ],
+          "loc": [
+            7,
+            25
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            1,
+            44
+          ],
+          "loc": [
+            2,
+            10
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            49,
+            2
+          ],
+          "loc": [
+            14,
+            12
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            6,
+            8
+          ],
+          "loc": [
+            10,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "file": "maze-32-32-2-i4-n40.path",
+      "sha256": "0efe62f79cf0443252141961336b61ac8251dfbd2eb7a68f1e68a9acdf5aeb25",
+      "agents": 40,
+      "counts": {
+        "vertex": 0,
+        "following": 355,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            37,
+            27
+          ],
+          "loc": [
+            25,
+            20
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            37,
+            27
+          ],
+          "loc": [
+            25,
+            19
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            1,
+            22
+          ],
+          "loc": [
+            20,
+            4
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            37,
+            27
+          ],
+          "loc": [
+            25,
+            18
+          ]
+        },
+        {
+          "type": "following",
+          "t": 3,
+          "agents": [
+            33,
+            35
+          ],
+          "loc": [
+            17,
+            11
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            20,
+            1
+          ],
+          "loc": [
+            21,
+            5
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            37,
+            27
+          ],
+          "loc": [
+            25,
+            17
+          ]
+        },
+        {
+          "type": "following",
+          "t": 4,
+          "agents": [
+            7,
+            28
+          ],
+          "loc": [
+            25,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "file": "maze-32-32-2-i4-n60.path",
+      "sha256": "ee2bb7cffafbe749ace1aa15ea7c79acd036b23a99d58954367232ad68101230",
+      "agents": 60,
+      "counts": {
+        "vertex": 0,
+        "following": 781,
+        "nonlocal_move": 0
+      },
+      "one_robust": false,
+      "witnesses": [
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            37,
+            27
+          ],
+          "loc": [
+            25,
+            20
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            38,
+            42
+          ],
+          "loc": [
+            19,
+            18
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            13,
+            53
+          ],
+          "loc": [
+            17,
+            23
+          ]
+        },
+        {
+          "type": "following",
+          "t": 1,
+          "agents": [
+            6,
+            55
+          ],
+          "loc": [
+            30,
+            31
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            37,
+            27
+          ],
+          "loc": [
+            25,
+            19
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            38,
+            42
+          ],
+          "loc": [
+            19,
+            19
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            12,
+            50
+          ],
+          "loc": [
+            18,
+            28
+          ]
+        },
+        {
+          "type": "following",
+          "t": 2,
+          "agents": [
+            13,
+            53
+          ],
+          "loc": [
+            17,
+            22
+          ]
+        }
+      ]
+    }
+  ],
+  "author-control": [
+    {
+      "file": "map_Paris_1_256_ins_14_an_120.path",
+      "sha256": "10aed3a4cf973beaca6882de2dada6a9df997e48f8eeccb053ce9a5c4cd99466",
+      "agents": 120,
+      "counts": {
+        "vertex": 0,
+        "following": 0,
+        "nonlocal_move": 0
+      },
+      "one_robust": true,
+      "witnesses": []
+    },
+    {
+      "file": "map_lak303d_ins_15_an_41.path",
+      "sha256": "1efc0c8ca0f94b7d7eb3aa885f1bf2ee7ea82f7f2b36832861f009ebd6d3b5cb",
+      "agents": 41,
+      "counts": {
+        "vertex": 0,
+        "following": 0,
+        "nonlocal_move": 0
+      },
+      "one_robust": true,
+      "witnesses": []
+    },
+    {
+      "file": "map_random-32-32-10_ins_16_an_60.path",
+      "sha256": "1ff86aa2bb8f584c1886704ed723b238c6380e56a02de1eaeeba9f7c00eecf6e",
+      "agents": 60,
+      "counts": {
+        "vertex": 0,
+        "following": 0,
+        "nonlocal_move": 0
+      },
+      "one_robust": true,
+      "witnesses": []
+    },
+    {
+      "file": "map_warehouse-10-20-10-2-1_ins_14_an_110.path",
+      "sha256": "2632b3bdf65dec769041f88577fc48a98322c0ed5631b342f8138c2b9d53e869",
+      "agents": 110,
+      "counts": {
+        "vertex": 0,
+        "following": 0,
+        "nonlocal_move": 0
+      },
+      "one_robust": true,
+      "witnesses": []
+    }
+  ]
+}

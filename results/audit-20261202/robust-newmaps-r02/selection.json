@@ -1,0 +1,47 @@
+{
+  "maps": [
+    [
+      "random-32-32-20",
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      "room-32-32-4",
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      "maze-32-32-2",
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ]
+  ],
+  "agents": [
+    40,
+    60
+  ],
+  "probabilities": [
+    0.002,
+    0.01,
+    0.03
+  ],
+  "snapshots": 2,
+  "k_robust": 1,
+  "low_level_sipp": false,
+  "root_seed": 20261202,
+  "path_seconds": 60,
+  "expected": 96,
+  "no_replacement": true,
+  "pbs_commit": "f1e08e104c0cb575d6f9ed8b26344c0b982f422d",
+  "pbs_archive_sha256": "e8b0b703fc63e0174cdc331293f4aa9fe539412f4919f373becdcead890e27af",
+  "pbs_binary_sha256": "b037d6d003971031776a94630853f124a7719b05c96afb7343f9421c01a61d56",
+  "delay_generator_sha256": "924fe579ba5d0d2e797045df2d07f434e7012114690993eb23f9ba6835d70a41"
+}

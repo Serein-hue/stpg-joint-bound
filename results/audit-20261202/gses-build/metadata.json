@@ -1,0 +1,37 @@
+{
+  "binary_sha256": "77786ad7832ef14b7b0cd4f67139756479d8ce912386ec738c2f5615cd706008",
+  "runner_sha256": "88dd7d7fc4506d50f33c37263573c89d42c864a2110679cfe9725ef402557669",
+  "command": {
+    "command": [
+      "g++",
+      "-O2",
+      "-std=c++17",
+      "-I<RESEARCH_ROOT>/stpg-reproduction-smoke-20261123-r02/package/source/common",
+      "-I<RESEARCH_ROOT>/2026-11-01-envelope-r01/author/inc",
+      "-I<RESEARCH_ROOT>/2026-11-01-envelope-r01/deps/boost_1_85_0",
+      "<RESEARCH_ROOT>/stpg-experiment-audit-20261202-r01/gses-build/gses_runner.cpp",
+      "<RESEARCH_ROOT>/stpg-reproduction-smoke-20261123-r02/package/source/common/Astar_search.cpp",
+      "<RESEARCH_ROOT>/stpg-reproduction-smoke-20261123-r02/package/source/common/heuristic_observed.cpp",
+      "<RESEARCH_ROOT>/2026-11-01-envelope-r01/author/src/graph/generate_graph.cpp",
+      "<RESEARCH_ROOT>/2026-11-01-envelope-r01/author/src/graph/graph.cpp",
+      "<RESEARCH_ROOT>/2026-11-01-envelope-r01/author/src/Algorithm/graph_algo.cpp",
+      "<RESEARCH_ROOT>/2026-11-01-envelope-r01/author/src/util/Timer.cpp",
+      "-o",
+      "<RESEARCH_ROOT>/stpg-experiment-audit-20261202-r01/gses-build/gses"
+    ],
+    "exit": 0,
+    "elapsed": 27.050242215394974
+  },
+  "configuration": [
+    "search",
+    "default",
+    "none",
+    "zero",
+    "true",
+    "false",
+    1.0
+  ],
+  "upstream_commit": "25fb931eff03f1cce23a22a68ab42b7533f85ab3",
+  "source_configuration": "script/run_exps.py GBS in pinned author STPG commit",
+  "instrumentation": "same archive output/termination instrumentation, evaluator disabled"
+}

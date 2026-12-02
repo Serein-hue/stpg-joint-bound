@@ -1,0 +1,14 @@
+{
+  "reference": {
+    "inputs": 7,
+    "solved_all": 6,
+    "trials": 35,
+    "mean_capped_seconds": 10.131165369706494
+  },
+  "joint": {
+    "inputs": 7,
+    "solved_all": 7,
+    "trials": 35,
+    "mean_capped_seconds": 5.737418746895024
+  }
+}

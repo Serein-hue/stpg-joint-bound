@@ -1,0 +1,4 @@
+stage,mode,inputs,repeats,solved_all,successful_runs,trials,mean_capped_seconds
+external-gses,gses,288,2,77,154,576,12.727345486249154
+external-gses,reference,288,2,186,373,576,7.032686879628778
+external-gses,joint,288,2,210,420,576,5.5160942624950415

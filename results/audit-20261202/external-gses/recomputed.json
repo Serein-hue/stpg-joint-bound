@@ -1,0 +1,36 @@
+{
+  "expected": 1728,
+  "records": 1728,
+  "rows": [
+    {
+      "stage": "external-gses",
+      "mode": "gses",
+      "inputs": 288,
+      "repeats": 2,
+      "solved_all": 77,
+      "successful_runs": 154,
+      "trials": 576,
+      "mean_capped_seconds": 12.727345486249154
+    },
+    {
+      "stage": "external-gses",
+      "mode": "reference",
+      "inputs": 288,
+      "repeats": 2,
+      "solved_all": 186,
+      "successful_runs": 373,
+      "trials": 576,
+      "mean_capped_seconds": 7.032686879628778
+    },
+    {
+      "stage": "external-gses",
+      "mode": "joint",
+      "inputs": 288,
+      "repeats": 2,
+      "solved_all": 210,
+      "successful_runs": 420,
+      "trials": 576,
+      "mean_capped_seconds": 5.5160942624950415
+    }
+  ]
+}

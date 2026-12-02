@@ -1,0 +1,36 @@
+{
+  "expected": 504,
+  "records": 504,
+  "rows": [
+    {
+      "stage": "newmaps-r2",
+      "mode": "reference",
+      "inputs": 84,
+      "repeats": 2,
+      "solved_all": 33,
+      "successful_runs": 66,
+      "trials": 168,
+      "mean_capped_seconds": 9.872790503470847
+    },
+    {
+      "stage": "newmaps-r2",
+      "mode": "pair",
+      "inputs": 84,
+      "repeats": 2,
+      "solved_all": 33,
+      "successful_runs": 66,
+      "trials": 168,
+      "mean_capped_seconds": 9.796751357459774
+    },
+    {
+      "stage": "newmaps-r2",
+      "mode": "joint",
+      "inputs": 84,
+      "repeats": 2,
+      "solved_all": 33,
+      "successful_runs": 66,
+      "trials": 168,
+      "mean_capped_seconds": 9.781796731165654
+    }
+  ]
+}

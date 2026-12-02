@@ -1,0 +1,20 @@
+{
+  "gses": {
+    "inputs": 288,
+    "solved_all": 77,
+    "trials": 576,
+    "mean_capped_seconds": 12.727345486249154
+  },
+  "reference": {
+    "inputs": 288,
+    "solved_all": 186,
+    "trials": 576,
+    "mean_capped_seconds": 7.032686879628778
+  },
+  "joint": {
+    "inputs": 288,
+    "solved_all": 210,
+    "trials": 576,
+    "mean_capped_seconds": 5.5160942624950415
+  }
+}
