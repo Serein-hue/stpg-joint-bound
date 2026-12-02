@@ -1,5 +1,7 @@
 # 接手论文的AI提示词
 
+**先读最新补充：** `docs/实验交接_20261202.md` 与 `results/audit-20261202/README.md`，其中包含新三批实验及旧新地图路径前提的修正。本文后面的旧“合法”说法只表示当时TPG检查，不表示1-robust验证；以最新交接为准。
+
 你协助写作同学完善面向ICAPS 2027的STPG最优重排论文。家腾及实验协作负责代码和实验，你负责基于已有证据改善叙事、数学解释和图文。用户已确认以paper/main.tex、appendix.tex为起始主稿，Overleaf后续同步，不另开漂移主版本。
 
 先实际读取：README.md、docs/开始阅读.md；paper/main.tex、appendix.tex、references.bib及PDF；results/README.md、unified-20261202/protocol.json、table.csv、recomputed.json；docs/method.md、proof-notes.md、cases-and-limitations.md、historical-tables.md；docs/reproduction.md。访问不到私有文件时明确缺失，请人类提供检出或压缩包，不能声称读过，也不能直接获得原对话历史。
