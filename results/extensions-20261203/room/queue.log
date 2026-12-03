@@ -1,0 +1,43 @@
+verify-frozen-binaries {}
+preparing-path {"identity": "room-64-64-8-i1-n20"}
+preparing-path {"identity": "room-64-64-8-i1-n30"}
+preparing-path {"identity": "room-64-64-8-i1-n40"}
+preparing-path {"identity": "room-64-64-8-i2-n20"}
+preparing-path {"identity": "room-64-64-8-i2-n30"}
+preparing-path {"identity": "room-64-64-8-i2-n40"}
+data-frozen {"available": 34}
+search 2 room-64-64-8-i1-n20-p0.03-s0 complete
+search 5 room-64-64-8-i1-n30-p0.002-s1 complete
+search 0 room-64-64-8-i1-n20-p0.01-s0 complete
+search 1 room-64-64-8-i1-n20-p0.01-s1 complete
+search 3 room-64-64-8-i1-n20-p0.03-s1 complete
+search 6 room-64-64-8-i1-n30-p0.01-s0 complete
+search 4 room-64-64-8-i1-n30-p0.002-s0 complete
+search 7 room-64-64-8-i1-n30-p0.01-s1 complete
+search 8 room-64-64-8-i1-n30-p0.03-s0 complete
+search 9 room-64-64-8-i1-n30-p0.03-s1 complete
+search 16 room-64-64-8-i2-n20-p0.002-s0 complete
+search 11 room-64-64-8-i1-n40-p0.002-s1 complete
+search 15 room-64-64-8-i1-n40-p0.03-s1 complete
+search 10 room-64-64-8-i1-n40-p0.002-s0 complete
+search 13 room-64-64-8-i1-n40-p0.01-s1 complete
+search 18 room-64-64-8-i2-n20-p0.01-s0 complete
+search 19 room-64-64-8-i2-n20-p0.01-s1 complete
+search 21 room-64-64-8-i2-n20-p0.03-s1 complete
+search 17 room-64-64-8-i2-n20-p0.002-s1 complete
+search 12 room-64-64-8-i1-n40-p0.01-s0 complete
+search 20 room-64-64-8-i2-n20-p0.03-s0 complete
+search 23 room-64-64-8-i2-n30-p0.002-s1 complete
+search 26 room-64-64-8-i2-n30-p0.03-s0 complete
+search 14 room-64-64-8-i1-n40-p0.03-s0 complete
+search 24 room-64-64-8-i2-n30-p0.01-s0 complete
+search 22 room-64-64-8-i2-n30-p0.002-s0 complete
+search 25 room-64-64-8-i2-n30-p0.01-s1 complete
+search 27 room-64-64-8-i2-n30-p0.03-s1 complete
+search 28 room-64-64-8-i2-n40-p0.002-s0 complete
+search 29 room-64-64-8-i2-n40-p0.002-s1 complete
+search 30 room-64-64-8-i2-n40-p0.01-s0 complete
+search 31 room-64-64-8-i2-n40-p0.01-s1 complete
+search 33 room-64-64-8-i2-n40-p0.03-s1 complete
+search 32 room-64-64-8-i2-n40-p0.03-s0 complete
+complete {"records": 272, "results": [{"map": "All", "mode": "reference", "inputs": 34, "solved": 29, "trials": 68, "capped_mean_seconds": 2.9185996148187447}, {"map": "All", "mode": "pair", "inputs": 34, "solved": 30, "trials": 68, "capped_mean_seconds": 2.372442903846283}, {"map": "All", "mode": "strong", "inputs": 34, "solved": 26, "trials": 68, "capped_mean_seconds": 5.645825889125905}, {"map": "All", "mode": "joint", "inputs": 34, "solved": 32, "trials": 68, "capped_mean_seconds": 1.5539404312422609}, {"map": "room-64-64-8", "mode": "reference", "inputs": 34, "solved": 29, "trials": 68, "capped_mean_seconds": 2.9185996148187447}, {"map": "room-64-64-8", "mode": "pair", "inputs": 34, "solved": 30, "trials": 68, "capped_mean_seconds": 2.372442903846283}, {"map": "room-64-64-8", "mode": "strong", "inputs": 34, "solved": 26, "trials": 68, "capped_mean_seconds": 5.645825889125905}, {"map": "room-64-64-8", "mode": "joint", "inputs": 34, "solved": 32, "trials": 68, "capped_mean_seconds": 1.5539404312422609}]}

@@ -1,0 +1,506 @@
+[
+  {
+    "case_id": "den520d-i1-n60-p0.002-s0",
+    "valid": true,
+    "vertices": 9819,
+    "topologically_visited": 9819,
+    "reference_sha256": "53c4ecf41acd02f202b6763a4ded4c676b84563c75145f4fabc773585ef636b3"
+  },
+  {
+    "case_id": "den520d-i1-n60-p0.002-s1",
+    "valid": true,
+    "vertices": 9819,
+    "topologically_visited": 9819,
+    "reference_sha256": "e2a18895d261a885a792779a8a51918e9a26d3fb36cfdf930f7e2638d202be88"
+  },
+  {
+    "case_id": "den520d-i1-n60-p0.01-s0",
+    "valid": true,
+    "vertices": 9819,
+    "topologically_visited": 9819,
+    "reference_sha256": "2cf9f04d7ebc999b1918a1d1a5e965dd19df07b420045a60281e81f504225dc7"
+  },
+  {
+    "case_id": "den520d-i1-n60-p0.01-s1",
+    "valid": true,
+    "vertices": 9819,
+    "topologically_visited": 9819,
+    "reference_sha256": "d5a8fae034814fff4e90b2413bc39b3de4df5bf3728b07b70712321e078bbcff"
+  },
+  {
+    "case_id": "den520d-i1-n60-p0.03-s0",
+    "valid": true,
+    "vertices": 9819,
+    "topologically_visited": 9819,
+    "reference_sha256": "4aaa7a99096b05900f72db4ef5c30e9d3b24de8966f12e1a293af17de35f6dfc"
+  },
+  {
+    "case_id": "den520d-i1-n60-p0.03-s1",
+    "valid": true,
+    "vertices": 9819,
+    "topologically_visited": 9819,
+    "reference_sha256": "db89b36ae9fd691f6b8f305401c683764761bab09aded8681bf65101e549d852"
+  },
+  {
+    "case_id": "den520d-i1-n100-p0.002-s0",
+    "valid": true,
+    "vertices": 16751,
+    "topologically_visited": 16751,
+    "reference_sha256": "adf03aed582c8b4d4eae228728f0f54825ae78d30efb540d73e4acc45d48a760"
+  },
+  {
+    "case_id": "den520d-i1-n100-p0.002-s1",
+    "valid": true,
+    "vertices": 16751,
+    "topologically_visited": 16751,
+    "reference_sha256": "d5dcac42c559d4766e14c11e45921712bf78eb1c80f16095a10ba2df5bd43f58"
+  },
+  {
+    "case_id": "den520d-i1-n100-p0.01-s0",
+    "valid": true,
+    "vertices": 16751,
+    "topologically_visited": 16751,
+    "reference_sha256": "e70c466a7fced413da0c99d029361ab22cdb46d300ed95cb58715639e72dd46a"
+  },
+  {
+    "case_id": "den520d-i1-n100-p0.01-s1",
+    "valid": true,
+    "vertices": 16751,
+    "topologically_visited": 16751,
+    "reference_sha256": "16e11d41e784160aae57fa70c8b4e9da80f0522202050f83f4eb937a6f420fec"
+  },
+  {
+    "case_id": "den520d-i1-n100-p0.03-s0",
+    "valid": true,
+    "vertices": 16751,
+    "topologically_visited": 16751,
+    "reference_sha256": "321cad688fa6e86985b54b9dcb767bd20b1f8b5841cc6df4dfc81c2c3202f78e"
+  },
+  {
+    "case_id": "den520d-i1-n100-p0.03-s1",
+    "valid": true,
+    "vertices": 16751,
+    "topologically_visited": 16751,
+    "reference_sha256": "726bbebc5d61da0fab7e82a086591af4737d7e69f903f328f6dd428f20ffc488"
+  },
+  {
+    "case_id": "den520d-i1-n140-p0.002-s0",
+    "valid": true,
+    "vertices": 25035,
+    "topologically_visited": 25035,
+    "reference_sha256": "f28384c2d23945567366b4ca21b7c71095fd2df55566bef20795c5ec1833bc5a"
+  },
+  {
+    "case_id": "den520d-i1-n140-p0.002-s1",
+    "valid": true,
+    "vertices": 25035,
+    "topologically_visited": 25035,
+    "reference_sha256": "66f445c1d9661ffd2fc1f5ec099f23d4bd17bf9b1cc679d79a5a5aad2d7d4689"
+  },
+  {
+    "case_id": "den520d-i1-n140-p0.01-s0",
+    "valid": true,
+    "vertices": 25035,
+    "topologically_visited": 25035,
+    "reference_sha256": "fc628992b282e6fc126710c0b810cb7dbd290f60ec51208602332fd5605b3c9a"
+  },
+  {
+    "case_id": "den520d-i1-n140-p0.01-s1",
+    "valid": true,
+    "vertices": 25035,
+    "topologically_visited": 25035,
+    "reference_sha256": "7f8d0b06b236620d47cdcb37942720c8bfa9d356da553f39ddf934a6885584d9"
+  },
+  {
+    "case_id": "den520d-i1-n140-p0.03-s0",
+    "valid": true,
+    "vertices": 25035,
+    "topologically_visited": 25035,
+    "reference_sha256": "aac0065e97d9fa4b7407ac93b11050c971630f46cf3d6daf4267867918d845eb"
+  },
+  {
+    "case_id": "den520d-i1-n140-p0.03-s1",
+    "valid": true,
+    "vertices": 25035,
+    "topologically_visited": 25035,
+    "reference_sha256": "ba5ed6afc886f1214879a2fb646d63a5da83d73f57a065beb97115e723bef33b"
+  },
+  {
+    "case_id": "den520d-i2-n60-p0.002-s0",
+    "valid": true,
+    "vertices": 10050,
+    "topologically_visited": 10050,
+    "reference_sha256": "33df01f0b1f49797c08bbf241ef897b029517a7a16d0a2fc992250dd74a5d259"
+  },
+  {
+    "case_id": "den520d-i2-n60-p0.002-s1",
+    "valid": true,
+    "vertices": 10050,
+    "topologically_visited": 10050,
+    "reference_sha256": "4659077dc31d3aba77f716c6a1b2e04326f078701445eed0dea0245480a70b86"
+  },
+  {
+    "case_id": "den520d-i2-n60-p0.01-s0",
+    "valid": true,
+    "vertices": 10050,
+    "topologically_visited": 10050,
+    "reference_sha256": "722cdd24cb23caddb1def14d2d5d04e6dd56944309247bd52a40b03350165482"
+  },
+  {
+    "case_id": "den520d-i2-n60-p0.01-s1",
+    "valid": true,
+    "vertices": 10050,
+    "topologically_visited": 10050,
+    "reference_sha256": "be2e7b53621a9d9c9177c66dde4da73d119b34ba1e9a740a384e375eb9a537a2"
+  },
+  {
+    "case_id": "den520d-i2-n60-p0.03-s0",
+    "valid": true,
+    "vertices": 10050,
+    "topologically_visited": 10050,
+    "reference_sha256": "e162814655a3152060db7ebc976139c792270b9682b0ecd7487554e1ff3a3019"
+  },
+  {
+    "case_id": "den520d-i2-n60-p0.03-s1",
+    "valid": true,
+    "vertices": 10050,
+    "topologically_visited": 10050,
+    "reference_sha256": "06c593c55950ba051608ed894b406fbe26b341109ce1e8a39d93badc511dd7ec"
+  },
+  {
+    "case_id": "den520d-i2-n100-p0.002-s0",
+    "valid": true,
+    "vertices": 17166,
+    "topologically_visited": 17166,
+    "reference_sha256": "14d0adea60af9a9c573ec6108bfe7b96439d58ac183c5e3db8760115bfaf91e0"
+  },
+  {
+    "case_id": "den520d-i2-n100-p0.002-s1",
+    "valid": true,
+    "vertices": 17166,
+    "topologically_visited": 17166,
+    "reference_sha256": "39a8171f4dedafcfbe633af41152e8092d188c2bfa2b8cc2f6e90e375e9dd51a"
+  },
+  {
+    "case_id": "den520d-i2-n100-p0.01-s0",
+    "valid": true,
+    "vertices": 17166,
+    "topologically_visited": 17166,
+    "reference_sha256": "3c2ff43098cdf79d74090c474bff1d8234c01279fd8597e203bad0b3d24954e1"
+  },
+  {
+    "case_id": "den520d-i2-n100-p0.01-s1",
+    "valid": true,
+    "vertices": 17166,
+    "topologically_visited": 17166,
+    "reference_sha256": "2e9ff70d6d6ff9cfebabba6edf01e22ab487599e7847024e542e670328b4b01f"
+  },
+  {
+    "case_id": "den520d-i2-n100-p0.03-s0",
+    "valid": true,
+    "vertices": 17166,
+    "topologically_visited": 17166,
+    "reference_sha256": "f5f95cf8209cd36a33dca926a3bb8d6200ae7d02a17f835fe108ce1c16c78c8c"
+  },
+  {
+    "case_id": "den520d-i2-n100-p0.03-s1",
+    "valid": true,
+    "vertices": 17166,
+    "topologically_visited": 17166,
+    "reference_sha256": "57448402c14ab99b2879b29074761c07cb0637df6a8505b1382f493c23c583f3"
+  },
+  {
+    "case_id": "den520d-i2-n140-p0.002-s0",
+    "valid": true,
+    "vertices": 24979,
+    "topologically_visited": 24979,
+    "reference_sha256": "157c9d108bbc765138d9f76910f3794b81d4e7960d898becda23aca89b1085e5"
+  },
+  {
+    "case_id": "den520d-i2-n140-p0.002-s1",
+    "valid": true,
+    "vertices": 24979,
+    "topologically_visited": 24979,
+    "reference_sha256": "3d2f5e849f7df11d8151f3e78319b9f45f9cab7cb70b51c8f846789c9d3ebec1"
+  },
+  {
+    "case_id": "den520d-i2-n140-p0.01-s0",
+    "valid": true,
+    "vertices": 24979,
+    "topologically_visited": 24979,
+    "reference_sha256": "b0c3811367fb658af99621b08a99bc2aebb04d7db482afa37dfa4fa237871234"
+  },
+  {
+    "case_id": "den520d-i2-n140-p0.01-s1",
+    "valid": true,
+    "vertices": 24979,
+    "topologically_visited": 24979,
+    "reference_sha256": "9bf5feb625489c241bf12b857f9ba0dc4c5dc747abda71410871085fc21a2384"
+  },
+  {
+    "case_id": "den520d-i2-n140-p0.03-s0",
+    "valid": true,
+    "vertices": 24979,
+    "topologically_visited": 24979,
+    "reference_sha256": "567fb53ac8f87aa9165d818123164823b6a1720301b0c837a886371f0e086b45"
+  },
+  {
+    "case_id": "den520d-i2-n140-p0.03-s1",
+    "valid": true,
+    "vertices": 24979,
+    "topologically_visited": 24979,
+    "reference_sha256": "57c3b6bc4fae5a13c12a8772b692fa56c2b0f1b682c26d7363decd9e2057db90"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n60-p0.002-s0",
+    "valid": true,
+    "vertices": 9823,
+    "topologically_visited": 9823,
+    "reference_sha256": "b8914c7b828fa2dfc384c7a485a69f69ae228533d7c437700b1874bf68447bfd"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n60-p0.002-s1",
+    "valid": true,
+    "vertices": 9823,
+    "topologically_visited": 9823,
+    "reference_sha256": "c27f0aa50c075d5023b2c78da8eff2cd3828eb78631a5078d180d8adf69b0b52"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n60-p0.01-s0",
+    "valid": true,
+    "vertices": 9823,
+    "topologically_visited": 9823,
+    "reference_sha256": "c59c0afe58d496c777b35cee08be85663dbd85a86164a5c0e2ecfbdf6776c999"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n60-p0.01-s1",
+    "valid": true,
+    "vertices": 9823,
+    "topologically_visited": 9823,
+    "reference_sha256": "0868f505c633ac023c53805f2c8aeb4c511aae5656e286f387ff7552cf7e0e6c"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n60-p0.03-s0",
+    "valid": true,
+    "vertices": 9823,
+    "topologically_visited": 9823,
+    "reference_sha256": "a8f0867756e4baa26da49f40f6f325b8518f0fc15a32eb8ea1fd8cfb8b142512"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n60-p0.03-s1",
+    "valid": true,
+    "vertices": 9823,
+    "topologically_visited": 9823,
+    "reference_sha256": "d56bd535a0b057e17d0744bff659f51ed7283b7b9a667943df186267c7513237"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n100-p0.002-s0",
+    "valid": true,
+    "vertices": 16175,
+    "topologically_visited": 16175,
+    "reference_sha256": "7b7c6c5d8f88d892d67e08e511fdc7d7ffa60cf5f60fe104968c468ae80dc812"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n100-p0.002-s1",
+    "valid": true,
+    "vertices": 16175,
+    "topologically_visited": 16175,
+    "reference_sha256": "e3f1a6b48d8627ba1c0a0ec4035fb6db27f55e4eedc485b5ffc5a9cf32f4002c"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n100-p0.01-s0",
+    "valid": true,
+    "vertices": 16175,
+    "topologically_visited": 16175,
+    "reference_sha256": "13ec6af2d46f5c5cc98a83f0b28270f478ff7e52e499b7811f89573ebdfc5df5"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n100-p0.01-s1",
+    "valid": true,
+    "vertices": 16175,
+    "topologically_visited": 16175,
+    "reference_sha256": "bfa18ca2258aa3abd21bf2918fd5b1b3b73a134e510bd8f7b425e55ce03df7cd"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n100-p0.03-s0",
+    "valid": true,
+    "vertices": 16175,
+    "topologically_visited": 16175,
+    "reference_sha256": "cc5c241c3340bada337b76f427f662668a3884f2b4f1b494d9db1c9a66568cf9"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n100-p0.03-s1",
+    "valid": true,
+    "vertices": 16175,
+    "topologically_visited": 16175,
+    "reference_sha256": "2902984d83f736791f42a31624979ddd23c48617f23965af5ef120a1b7a8481a"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n140-p0.002-s0",
+    "valid": true,
+    "vertices": 22594,
+    "topologically_visited": 22594,
+    "reference_sha256": "2a0c928bf6abe27bc26c3f65d7887ac5cce0cbf5ddb821f62a6558c164140691"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n140-p0.002-s1",
+    "valid": true,
+    "vertices": 22594,
+    "topologically_visited": 22594,
+    "reference_sha256": "2d503db0bab1ab97dc3e08f6a18e4a58031f3248ddb77d9a062df5a9bbba8d99"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n140-p0.01-s0",
+    "valid": true,
+    "vertices": 22594,
+    "topologically_visited": 22594,
+    "reference_sha256": "49e2d5aeb90754fc60fe0632165aae9653b870fa0dd4fd3b889059f88de33a00"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n140-p0.01-s1",
+    "valid": true,
+    "vertices": 22594,
+    "topologically_visited": 22594,
+    "reference_sha256": "a7b84d698eb29e645663fe7d31ca975823eeb22cf4504d53d1823b99498f87bb"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n140-p0.03-s0",
+    "valid": true,
+    "vertices": 22594,
+    "topologically_visited": 22594,
+    "reference_sha256": "385699111d10d84be7020b1af18bf0a700f526479c9fb6b4c53d4c31b1c10839"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i1-n140-p0.03-s1",
+    "valid": true,
+    "vertices": 22594,
+    "topologically_visited": 22594,
+    "reference_sha256": "395f700163109ebc67b899d32e9078625f2122e1a9b6d8396c00a92241161d72"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n60-p0.002-s0",
+    "valid": true,
+    "vertices": 9324,
+    "topologically_visited": 9324,
+    "reference_sha256": "d8aa8e75391b1f375f32af468d746e3c046abc84e319a14f07e03001d0d91f20"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n60-p0.002-s1",
+    "valid": true,
+    "vertices": 9324,
+    "topologically_visited": 9324,
+    "reference_sha256": "4a7def01d62af0c2b14d3c95de9186f4394824ed82fe961455999a328b418baa"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n60-p0.01-s0",
+    "valid": true,
+    "vertices": 9324,
+    "topologically_visited": 9324,
+    "reference_sha256": "6a391080b35b56ac37e74a78e202f981a978ba6123327a0fb6d2a2baebcb9bd5"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n60-p0.01-s1",
+    "valid": true,
+    "vertices": 9324,
+    "topologically_visited": 9324,
+    "reference_sha256": "e1cccb22a901bac58581a2f67ed30f500caa75d8358f22ec465217fe240264cf"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n60-p0.03-s0",
+    "valid": true,
+    "vertices": 9324,
+    "topologically_visited": 9324,
+    "reference_sha256": "ed3c00a02c1d7bd14f8deda7d3669c8cfed1d49478627bbd85e2c4aea855d0b8"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n60-p0.03-s1",
+    "valid": true,
+    "vertices": 9324,
+    "topologically_visited": 9324,
+    "reference_sha256": "55ca2301f3084e7f2b98da8f66d1bdcba76524614d5ce3d3348376ec63da0590"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n100-p0.002-s0",
+    "valid": true,
+    "vertices": 15971,
+    "topologically_visited": 15971,
+    "reference_sha256": "f27e127b13ac8a2955d9f0a7210204d53fbb45258477483279c670cc8e59e6a4"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n100-p0.002-s1",
+    "valid": true,
+    "vertices": 15971,
+    "topologically_visited": 15971,
+    "reference_sha256": "ef09d753766aa78721bb09ab0fb0b0e7b91d171e003f664f7ceb0593cf6e3171"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n100-p0.01-s0",
+    "valid": true,
+    "vertices": 15971,
+    "topologically_visited": 15971,
+    "reference_sha256": "0b04133c653296533699e7c20301777860423abb3388cf25c58fd71d3e572df2"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n100-p0.01-s1",
+    "valid": true,
+    "vertices": 15971,
+    "topologically_visited": 15971,
+    "reference_sha256": "c387868bbcf5fadc68f56fc576e577c7cc354dd1cd4cd0e3771929678b64fee6"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n100-p0.03-s0",
+    "valid": true,
+    "vertices": 15971,
+    "topologically_visited": 15971,
+    "reference_sha256": "9bd16a4deb2926ce64061ea92b7c632e5dec367678a08cfd7ba3f83462de87fb"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n100-p0.03-s1",
+    "valid": true,
+    "vertices": 15971,
+    "topologically_visited": 15971,
+    "reference_sha256": "5e11535681d54a907691a893b76fef97f48c0cd512f58d16b81496201b4f24f9"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n140-p0.002-s0",
+    "valid": true,
+    "vertices": 22326,
+    "topologically_visited": 22326,
+    "reference_sha256": "a14e4fdbe6c27f2df04f6313e8a73b3419129bf69ad6f74f0c57925c1aa64cb8"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n140-p0.002-s1",
+    "valid": true,
+    "vertices": 22326,
+    "topologically_visited": 22326,
+    "reference_sha256": "2bd13d2b588f2ac4d156fd8a7d431dae6655466f433c012afd66f0067ccd8440"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n140-p0.01-s0",
+    "valid": true,
+    "vertices": 22326,
+    "topologically_visited": 22326,
+    "reference_sha256": "adf995a123e23747261d115bd3e27635035814462e2eca9e0ad79f69f3d39a0f"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n140-p0.01-s1",
+    "valid": true,
+    "vertices": 22326,
+    "topologically_visited": 22326,
+    "reference_sha256": "4113e3d788ac59ff4e385ee9b0084f3919c351d54c4cfb7ac129e0cb2df03838"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n140-p0.03-s0",
+    "valid": true,
+    "vertices": 22326,
+    "topologically_visited": 22326,
+    "reference_sha256": "bf2efe442db813a1cdeba5e783a743bc95639c1d17fec9b4fd6cef797bce1e98"
+  },
+  {
+    "case_id": "warehouse-20-40-10-2-1-i2-n140-p0.03-s1",
+    "valid": true,
+    "vertices": 22326,
+    "topologically_visited": 22326,
+    "reference_sha256": "d9523a781dd093d57e61d044b9ac3d65d3dc836eb5866faa432ca6cc06ee490f"
+  }
+]

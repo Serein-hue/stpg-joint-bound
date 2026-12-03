@@ -1,0 +1,98 @@
+[
+  {
+    "map": "All",
+    "mode": "reference",
+    "inputs": 72,
+    "solved": 67,
+    "trials": 144,
+    "capped_mean_seconds": 1.7388078209737108
+  },
+  {
+    "map": "All",
+    "mode": "pair",
+    "inputs": 72,
+    "solved": 69,
+    "trials": 144,
+    "capped_mean_seconds": 1.490589624309602
+  },
+  {
+    "map": "All",
+    "mode": "strong",
+    "inputs": 72,
+    "solved": 67,
+    "trials": 144,
+    "capped_mean_seconds": 2.2222941169877433
+  },
+  {
+    "map": "All",
+    "mode": "joint",
+    "inputs": 72,
+    "solved": 70,
+    "trials": 144,
+    "capped_mean_seconds": 1.13565119009258
+  },
+  {
+    "map": "den520d",
+    "mode": "reference",
+    "inputs": 36,
+    "solved": 31,
+    "trials": 72,
+    "capped_mean_seconds": 3.096119324211031
+  },
+  {
+    "map": "den520d",
+    "mode": "pair",
+    "inputs": 36,
+    "solved": 33,
+    "trials": 72,
+    "capped_mean_seconds": 2.597931359998054
+  },
+  {
+    "map": "den520d",
+    "mode": "strong",
+    "inputs": 36,
+    "solved": 31,
+    "trials": 72,
+    "capped_mean_seconds": 3.6348625365385994
+  },
+  {
+    "map": "den520d",
+    "mode": "joint",
+    "inputs": 36,
+    "solved": 34,
+    "trials": 72,
+    "capped_mean_seconds": 1.8858166586142033
+  },
+  {
+    "map": "warehouse-20-40-10-2-1",
+    "mode": "reference",
+    "inputs": 36,
+    "solved": 36,
+    "trials": 72,
+    "capped_mean_seconds": 0.3814963177363906
+  },
+  {
+    "map": "warehouse-20-40-10-2-1",
+    "mode": "pair",
+    "inputs": 36,
+    "solved": 36,
+    "trials": 72,
+    "capped_mean_seconds": 0.3832478886211498
+  },
+  {
+    "map": "warehouse-20-40-10-2-1",
+    "mode": "strong",
+    "inputs": 36,
+    "solved": 36,
+    "trials": 72,
+    "capped_mean_seconds": 0.8097256974368874
+  },
+  {
+    "map": "warehouse-20-40-10-2-1",
+    "mode": "joint",
+    "inputs": 36,
+    "solved": 36,
+    "trials": 72,
+    "capped_mean_seconds": 0.38548572157095706
+  }
+]

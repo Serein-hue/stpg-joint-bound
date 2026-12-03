@@ -1,0 +1,7 @@
+{
+  "file": "stpg-extension-evidence-20261203.tar.gz",
+  "bytes": 118255272,
+  "sha256": "6a0eeab256255f742eaf11dbf39a591892b36e971beef698d5b187299d0fec78",
+  "files": 4081,
+  "transformations": "Text files replace server home path with <SERVER_HOME>; geometry and numbers preserved"
+}

@@ -1,0 +1,87 @@
+verify-frozen-binaries {}
+preparing-path {"identity": "den520d-i1-n60"}
+preparing-path {"identity": "den520d-i1-n100"}
+preparing-path {"identity": "den520d-i1-n140"}
+preparing-path {"identity": "den520d-i2-n60"}
+preparing-path {"identity": "den520d-i2-n100"}
+preparing-path {"identity": "den520d-i2-n140"}
+preparing-path {"identity": "warehouse-20-40-10-2-1-i1-n60"}
+preparing-path {"identity": "warehouse-20-40-10-2-1-i1-n100"}
+preparing-path {"identity": "warehouse-20-40-10-2-1-i1-n140"}
+preparing-path {"identity": "warehouse-20-40-10-2-1-i2-n60"}
+preparing-path {"identity": "warehouse-20-40-10-2-1-i2-n100"}
+preparing-path {"identity": "warehouse-20-40-10-2-1-i2-n140"}
+data-frozen {"available": 72}
+search 0 den520d-i1-n60-p0.002-s0 complete
+search 3 den520d-i1-n60-p0.01-s1 complete
+search 5 den520d-i1-n60-p0.03-s1 complete
+search 4 den520d-i1-n60-p0.03-s0 complete
+search 2 den520d-i1-n60-p0.01-s0 complete
+search 1 den520d-i1-n60-p0.002-s1 complete
+search 6 den520d-i1-n100-p0.002-s0 complete
+search 7 den520d-i1-n100-p0.002-s1 complete
+search 8 den520d-i1-n100-p0.01-s0 complete
+search 9 den520d-i1-n100-p0.01-s1 complete
+search 11 den520d-i1-n100-p0.03-s1 complete
+search 10 den520d-i1-n100-p0.03-s0 complete
+search 12 den520d-i1-n140-p0.002-s0 complete
+search 19 den520d-i2-n60-p0.002-s1 complete
+search 18 den520d-i2-n60-p0.002-s0 complete
+search 13 den520d-i1-n140-p0.002-s1 complete
+search 20 den520d-i2-n60-p0.01-s0 complete
+search 15 den520d-i1-n140-p0.01-s1 complete
+search 21 den520d-i2-n60-p0.01-s1 complete
+search 27 den520d-i2-n100-p0.01-s1 complete
+search 26 den520d-i2-n100-p0.01-s0 complete
+search 23 den520d-i2-n60-p0.03-s1 complete
+search 28 den520d-i2-n100-p0.03-s0 complete
+search 16 den520d-i1-n140-p0.03-s0 complete
+search 29 den520d-i2-n100-p0.03-s1 complete
+search 36 warehouse-20-40-10-2-1-i1-n60-p0.002-s0 complete
+search 37 warehouse-20-40-10-2-1-i1-n60-p0.002-s1 complete
+search 24 den520d-i2-n100-p0.002-s0 complete
+search 44 warehouse-20-40-10-2-1-i1-n100-p0.01-s0 complete
+search 45 warehouse-20-40-10-2-1-i1-n100-p0.01-s1 complete
+search 52 warehouse-20-40-10-2-1-i1-n140-p0.03-s0 complete
+search 53 warehouse-20-40-10-2-1-i1-n140-p0.03-s1 complete
+search 60 warehouse-20-40-10-2-1-i2-n100-p0.002-s0 complete
+search 61 warehouse-20-40-10-2-1-i2-n100-p0.002-s1 complete
+search 68 warehouse-20-40-10-2-1-i2-n140-p0.01-s0 complete
+search 69 warehouse-20-40-10-2-1-i2-n140-p0.01-s1 complete
+search 32 den520d-i2-n140-p0.01-s0 complete
+search 40 warehouse-20-40-10-2-1-i1-n60-p0.03-s0 complete
+search 14 den520d-i1-n140-p0.01-s0 complete
+search 17 den520d-i1-n140-p0.03-s1 complete
+search 48 warehouse-20-40-10-2-1-i1-n140-p0.002-s0 complete
+search 22 den520d-i2-n60-p0.03-s0 complete
+search 56 warehouse-20-40-10-2-1-i2-n60-p0.01-s0 complete
+search 25 den520d-i2-n100-p0.002-s1 complete
+search 64 warehouse-20-40-10-2-1-i2-n100-p0.03-s0 complete
+search 30 den520d-i2-n140-p0.002-s0 complete
+search 38 warehouse-20-40-10-2-1-i1-n60-p0.01-s0 complete
+search 31 den520d-i2-n140-p0.002-s1 complete
+search 46 warehouse-20-40-10-2-1-i1-n100-p0.03-s0 complete
+search 39 warehouse-20-40-10-2-1-i1-n60-p0.01-s1 complete
+search 54 warehouse-20-40-10-2-1-i2-n60-p0.002-s0 complete
+search 47 warehouse-20-40-10-2-1-i1-n100-p0.03-s1 complete
+search 62 warehouse-20-40-10-2-1-i2-n100-p0.01-s0 complete
+search 55 warehouse-20-40-10-2-1-i2-n60-p0.002-s1 complete
+search 63 warehouse-20-40-10-2-1-i2-n100-p0.01-s1 complete
+search 70 warehouse-20-40-10-2-1-i2-n140-p0.03-s0 complete
+search 33 den520d-i2-n140-p0.01-s1 complete
+search 41 warehouse-20-40-10-2-1-i1-n60-p0.03-s1 complete
+search 71 warehouse-20-40-10-2-1-i2-n140-p0.03-s1 complete
+search 35 den520d-i2-n140-p0.03-s1 complete
+search 34 den520d-i2-n140-p0.03-s0 complete
+search 49 warehouse-20-40-10-2-1-i1-n140-p0.002-s1 complete
+search 43 warehouse-20-40-10-2-1-i1-n100-p0.002-s1 complete
+search 57 warehouse-20-40-10-2-1-i2-n60-p0.01-s1 complete
+search 42 warehouse-20-40-10-2-1-i1-n100-p0.002-s0 complete
+search 65 warehouse-20-40-10-2-1-i2-n100-p0.03-s1 complete
+search 51 warehouse-20-40-10-2-1-i1-n140-p0.01-s1 complete
+search 59 warehouse-20-40-10-2-1-i2-n60-p0.03-s1 complete
+search 50 warehouse-20-40-10-2-1-i1-n140-p0.01-s0 complete
+search 58 warehouse-20-40-10-2-1-i2-n60-p0.03-s0 complete
+search 67 warehouse-20-40-10-2-1-i2-n140-p0.002-s1 complete
+search 66 warehouse-20-40-10-2-1-i2-n140-p0.002-s0 complete
+complete {"records": 576, "results": [{"map": "All", "mode": "reference", "inputs": 72, "solved": 67, "trials": 144, "capped_mean_seconds": 1.7388078209737108}, {"map": "All", "mode": "pair", "inputs": 72, "solved": 69, "trials": 144, "capped_mean_seconds": 1.490589624309602}, {"map": "All", "mode": "strong", "inputs": 72, "solved": 67, "trials": 144, "capped_mean_seconds": 2.2222941169877433}, {"map": "All", "mode": "joint", "inputs": 72, "solved": 70, "trials": 144, "capped_mean_seconds": 1.13565119009258}, {"map": "den520d", "mode": "reference", "inputs": 36, "solved": 31, "trials": 72, "capped_mean_seconds": 3.096119324211031}, {"map": "den520d", "mode": "pair", "inputs": 36, "solved": 33, "trials": 72, "capped_mean_seconds": 2.597931359998054}, {"map": "den520d", "mode": "strong", "inputs": 36, "solved": 31, "trials": 72, "capped_mean_seconds": 3.6348625365385994}, {"map": "den520d", "mode": "joint", "inputs": 36, "solved": 34, "trials": 72, "capped_mean_seconds": 1.8858166586142033}, {"map": "warehouse-20-40-10-2-1", "mode": "reference", "inputs": 36, "solved": 36, "trials": 72, "capped_mean_seconds": 0.3814963177363906}, {"map": "warehouse-20-40-10-2-1", "mode": "pair", "inputs": 36, "solved": 36, "trials": 72, "capped_mean_seconds": 0.3832478886211498}, {"map": "warehouse-20-40-10-2-1", "mode": "strong", "inputs": 36, "solved": 36, "trials": 72, "capped_mean_seconds": 0.8097256974368874}, {"map": "warehouse-20-40-10-2-1", "mode": "joint", "inputs": 36, "solved": 36, "trials": 72, "capped_mean_seconds": 0.38548572157095706}]}

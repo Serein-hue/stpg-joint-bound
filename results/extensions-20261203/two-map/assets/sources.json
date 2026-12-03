@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://movingai.com/benchmarks/mapf/den520d.map.zip",
+    "sha256": "bfe079f4ecd6fd2db484a23e1b092b463eebb63e47148ae235ad8d0612413a26",
+    "bytes": 3303
+  },
+  {
+    "url": "https://movingai.com/benchmarks/mapf/den520d.map-scen-random.zip",
+    "sha256": "fdc63764186dbbae870c93c5cceecabc469f45cf371c190decf2f92b440fbfa9",
+    "bytes": 328743
+  },
+  {
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-20-40-10-2-1.map.zip",
+    "sha256": "c117920858e83f4c64eaf41d76fef4946cbdf38d9725b664a3646684ea3d4f04",
+    "bytes": 736
+  },
+  {
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-20-40-10-2-1.map-scen-random.zip",
+    "sha256": "9425edb1aaa736ed345cc9c2cca26e29f556184257eb8a7847dda42d098a8cae",
+    "bytes": 315469
+  }
+]

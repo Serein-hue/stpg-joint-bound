@@ -1,0 +1,28 @@
+{
+  "maps": [
+    "den520d",
+    "warehouse-20-40-10-2-1"
+  ],
+  "scenarios": [
+    1,
+    2
+  ],
+  "agents": [
+    60,
+    100,
+    140
+  ],
+  "probabilities": [
+    0.002,
+    0.01,
+    0.03
+  ],
+  "snapshots": 2,
+  "root_seed": 20261203,
+  "pbs_seconds": 60,
+  "k_robust": 1,
+  "sipp": 0,
+  "expected": 72,
+  "pbs_sha256": "b037d6d003971031776a94630853f124a7719b05c96afb7343f9421c01a61d56",
+  "generator_sha256": "924fe579ba5d0d2e797045df2d07f434e7012114690993eb23f9ba6835d70a41"
+}

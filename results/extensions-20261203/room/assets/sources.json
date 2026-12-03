@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://movingai.com/benchmarks/mapf/room-64-64-8.map.zip",
+    "sha256": "7b354497b6fee9e02dd1caa6339a2877d9cdbe741d6bbfcfdfa1961673b4426a",
+    "bytes": 447
+  },
+  {
+    "url": "https://movingai.com/benchmarks/mapf/room-64-64-8.map-scen-random.zip",
+    "sha256": "c0f2b4c317a68e1a92efd57ed6dc9ee3c3934975a9532a958890bf1ea313b4e8",
+    "bytes": 251572
+  }
+]

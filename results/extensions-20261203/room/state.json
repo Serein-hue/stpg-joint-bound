@@ -1,0 +1,71 @@
+{
+  "stage": "complete",
+  "time": 1796285274.6096475,
+  "records": 272,
+  "results": [
+    {
+      "map": "All",
+      "mode": "reference",
+      "inputs": 34,
+      "solved": 29,
+      "trials": 68,
+      "capped_mean_seconds": 2.9185996148187447
+    },
+    {
+      "map": "All",
+      "mode": "pair",
+      "inputs": 34,
+      "solved": 30,
+      "trials": 68,
+      "capped_mean_seconds": 2.372442903846283
+    },
+    {
+      "map": "All",
+      "mode": "strong",
+      "inputs": 34,
+      "solved": 26,
+      "trials": 68,
+      "capped_mean_seconds": 5.645825889125905
+    },
+    {
+      "map": "All",
+      "mode": "joint",
+      "inputs": 34,
+      "solved": 32,
+      "trials": 68,
+      "capped_mean_seconds": 1.5539404312422609
+    },
+    {
+      "map": "room-64-64-8",
+      "mode": "reference",
+      "inputs": 34,
+      "solved": 29,
+      "trials": 68,
+      "capped_mean_seconds": 2.9185996148187447
+    },
+    {
+      "map": "room-64-64-8",
+      "mode": "pair",
+      "inputs": 34,
+      "solved": 30,
+      "trials": 68,
+      "capped_mean_seconds": 2.372442903846283
+    },
+    {
+      "map": "room-64-64-8",
+      "mode": "strong",
+      "inputs": 34,
+      "solved": 26,
+      "trials": 68,
+      "capped_mean_seconds": 5.645825889125905
+    },
+    {
+      "map": "room-64-64-8",
+      "mode": "joint",
+      "inputs": 34,
+      "solved": 32,
+      "trials": 68,
+      "capped_mean_seconds": 1.5539404312422609
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "reference": {
+    "inputs": 72,
+    "solved_all": 67,
+    "trials": 144,
+    "mean_capped_seconds": 1.7388078209737108
+  },
+  "pair": {
+    "inputs": 72,
+    "solved_all": 69,
+    "trials": 144,
+    "mean_capped_seconds": 1.490589624309602
+  },
+  "strong": {
+    "inputs": 72,
+    "solved_all": 67,
+    "trials": 144,
+    "mean_capped_seconds": 2.2222941169877433
+  },
+  "joint": {
+    "inputs": 72,
+    "solved_all": 70,
+    "trials": 144,
+    "mean_capped_seconds": 1.13565119009258
+  }
+}
