@@ -1,0 +1,4 @@
+mode,inputs,solved_both,capped_seconds,statuses,both_vs_full,only_full,only_variant,common_all_three,common_expanded,common_profile_seconds,common_evaluation_seconds,common_cuts
+full,288,211,5.47283,"{'optimal': 422, 'watchdog': 154}",211,0,0,190,64482,11.137,8.381,8918
+no_zero_screen,288,190,7.368705,"{'optimal': 381, 'watchdog': 195}",190,21,0,190,66098,276.36,336.917,5535
+no_cut,288,210,5.558992,"{'optimal': 420, 'watchdog': 156}",210,1,0,190,72756,13.013,11.657,0

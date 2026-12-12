@@ -1,0 +1,14 @@
+{
+  "lazy": {
+    "inputs": 288,
+    "solved_all": 211,
+    "trials": 576,
+    "mean_capped_seconds": 5.452971715214921
+  },
+  "eager": {
+    "inputs": 288,
+    "solved_all": 210,
+    "trials": 576,
+    "mean_capped_seconds": 5.483782736012169
+  }
+}
