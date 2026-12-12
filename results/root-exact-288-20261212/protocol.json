@@ -1,0 +1,17 @@
+{
+  "inputs": 288,
+  "start_cores": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "calibration_inputs": 37,
+  "capture_seconds": 16,
+  "per_model_seconds": 2,
+  "manifest_sha256": "336a73e3730c259632aac281cc9d2019a373d45c44d2c61d0d1491ccde3e32db",
+  "archived_result_sha256": "2848b87cb72e5ad1a9f201f204cdbf7d3b66c0f48f65c1965b999f8fd468d3c5",
+  "model_source_sha256": "fe474b951a8dbdd91a4e58cdfccbdceb9a8b2ad52940434ab4277f9b6fc4975c",
+  "capture_source_sha256": "ed80a6eaedb704a9eea2f4c8b90e05a14801a6410a826b11da5128d3aaf63d5e",
+  "queue_source_sha256": "90cb656cb207e5fea877b483f77912e179f57021646eb8bdfffd030d3ad6f257"
+}

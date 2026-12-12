@@ -1,0 +1,289 @@
+case_id,map,C0,HP,HJ,gap,online_certified,reason
+Paris_1_256-i14-n120-p002-s0,Paris_1_256,30836,12,13,1,1,positive_integer_closed_session
+Paris_1_256-i14-n120-p002-s1,Paris_1_256,30491,12,13,1,1,positive_integer_closed_session
+Paris_1_256-i14-n120-p01-s0,Paris_1_256,31554,12,13,1,1,positive_integer_closed_session
+Paris_1_256-i14-n120-p01-s1,Paris_1_256,31427,13,14,1,1,positive_integer_closed_session
+Paris_1_256-i14-n120-p03-s0,Paris_1_256,31580,18,19,1,1,positive_integer_closed_session
+Paris_1_256-i14-n120-p03-s1,Paris_1_256,31628,25,31,6,1,positive_integer_closed_session
+Paris_1_256-i14-n160-p002-s0,Paris_1_256,41418,24,26,2,0,key domain
+Paris_1_256-i14-n160-p002-s1,Paris_1_256,40942,24,25,1,0,key domain
+Paris_1_256-i14-n160-p01-s0,Paris_1_256,41893,26,29,3,0,key domain
+Paris_1_256-i14-n160-p01-s1,Paris_1_256,41750,32,37,5,0,key domain
+Paris_1_256-i14-n160-p03-s0,Paris_1_256,41933,37,40,3,0,key domain
+Paris_1_256-i14-n160-p03-s1,Paris_1_256,41994,32,35,3,0,key domain
+Paris_1_256-i14-n200-p002-s0,Paris_1_256,54351,40,49,9,0,edge encoding domain
+Paris_1_256-i14-n200-p002-s1,Paris_1_256,53751,39,48,9,0,edge encoding domain
+Paris_1_256-i14-n200-p01-s0,Paris_1_256,54633,67,78,11,0,edge encoding domain
+Paris_1_256-i14-n200-p01-s1,Paris_1_256,54603,41,52,11,0,edge encoding domain
+Paris_1_256-i14-n200-p03-s0,Paris_1_256,54597,49,64,15,0,edge encoding domain
+Paris_1_256-i14-n200-p03-s1,Paris_1_256,54617,52,62,10,0,edge encoding domain
+Paris_1_256-i15-n120-p002-s0,Paris_1_256,30177,8,9,1,1,positive_integer_closed_session
+Paris_1_256-i15-n120-p002-s1,Paris_1_256,30047,6,7,1,1,positive_integer_closed_session
+Paris_1_256-i15-n120-p01-s0,Paris_1_256,30166,4,5,1,1,positive_integer_closed_session
+Paris_1_256-i15-n120-p01-s1,Paris_1_256,30340,16,20,4,1,positive_integer_closed_session
+Paris_1_256-i15-n120-p03-s0,Paris_1_256,30328,4,6,2,1,positive_integer_closed_session
+Paris_1_256-i15-n120-p03-s1,Paris_1_256,30286,7,8,1,1,positive_integer_closed_session
+Paris_1_256-i15-n160-p002-s0,Paris_1_256,41368,13,13,0,0,key domain
+Paris_1_256-i15-n160-p002-s1,Paris_1_256,40721,26,31,5,0,key domain
+Paris_1_256-i15-n160-p01-s0,Paris_1_256,41360,12,12,0,0,key domain
+Paris_1_256-i15-n160-p01-s1,Paris_1_256,41360,12,12,0,0,key domain
+Paris_1_256-i15-n160-p03-s0,Paris_1_256,41441,18,20,2,0,key domain
+Paris_1_256-i15-n160-p03-s1,Paris_1_256,41456,35,42,7,0,key domain
+Paris_1_256-i15-n200-p002-s0,Paris_1_256,53190,22,23,1,0,edge encoding domain
+Paris_1_256-i15-n200-p002-s1,Paris_1_256,52587,23,24,1,0,edge encoding domain
+Paris_1_256-i15-n200-p01-s0,Paris_1_256,53006,25,28,3,0,edge encoding domain
+Paris_1_256-i15-n200-p01-s1,Paris_1_256,53036,28,31,3,0,edge encoding domain
+Paris_1_256-i15-n200-p03-s0,Paris_1_256,53286,32,35,3,0,edge encoding domain
+Paris_1_256-i15-n200-p03-s1,Paris_1_256,53228,27,31,4,0,edge encoding domain
+Paris_1_256-i17-n120-p002-s0,Paris_1_256,27996,10,12,2,1,positive_integer_closed_session
+Paris_1_256-i17-n120-p002-s1,Paris_1_256,28843,12,17,5,1,positive_integer_closed_session
+Paris_1_256-i17-n120-p01-s0,Paris_1_256,28903,14,17,3,1,positive_integer_closed_session
+Paris_1_256-i17-n120-p01-s1,Paris_1_256,28855,12,13,1,1,positive_integer_closed_session
+Paris_1_256-i17-n120-p03-s0,Paris_1_256,29008,13,17,4,1,positive_integer_closed_session
+Paris_1_256-i17-n120-p03-s1,Paris_1_256,29004,17,20,3,1,positive_integer_closed_session
+Paris_1_256-i17-n160-p002-s0,Paris_1_256,38428,16,17,1,0,key domain
+Paris_1_256-i17-n160-p002-s1,Paris_1_256,39222,18,19,1,0,key domain
+Paris_1_256-i17-n160-p01-s0,Paris_1_256,39231,18,19,1,0,key domain
+Paris_1_256-i17-n160-p01-s1,Paris_1_256,39299,20,21,1,0,key domain
+Paris_1_256-i17-n160-p03-s0,Paris_1_256,39265,20,22,2,0,key domain
+Paris_1_256-i17-n160-p03-s1,Paris_1_256,39278,20,21,1,0,key domain
+Paris_1_256-i17-n200-p002-s0,Paris_1_256,49287,26,29,3,0,edge encoding domain
+Paris_1_256-i17-n200-p002-s1,Paris_1_256,49293,24,27,3,0,edge encoding domain
+Paris_1_256-i17-n200-p01-s0,Paris_1_256,49561,34,42,8,0,edge encoding domain
+Paris_1_256-i17-n200-p01-s1,Paris_1_256,49522,32,35,3,0,edge encoding domain
+Paris_1_256-i17-n200-p03-s0,Paris_1_256,49602,35,39,4,0,edge encoding domain
+Paris_1_256-i17-n200-p03-s1,Paris_1_256,49572,30,34,4,0,edge encoding domain
+Paris_1_256-i22-n120-p002-s0,Paris_1_256,27954,6,7,1,1,positive_integer_closed_session
+Paris_1_256-i22-n120-p002-s1,Paris_1_256,27945,16,19,3,1,positive_integer_closed_session
+Paris_1_256-i22-n120-p01-s0,Paris_1_256,27971,7,8,1,1,positive_integer_closed_session
+Paris_1_256-i22-n120-p01-s1,Paris_1_256,28072,6,7,1,1,positive_integer_closed_session
+Paris_1_256-i22-n120-p03-s0,Paris_1_256,28120,9,13,4,1,positive_integer_closed_session
+Paris_1_256-i22-n120-p03-s1,Paris_1_256,28093,10,11,1,1,positive_integer_closed_session
+Paris_1_256-i22-n160-p002-s0,Paris_1_256,38381,16,17,1,0,key domain
+Paris_1_256-i22-n160-p002-s1,Paris_1_256,38534,16,17,1,0,key domain
+Paris_1_256-i22-n160-p01-s0,Paris_1_256,38532,16,17,1,0,key domain
+Paris_1_256-i22-n160-p01-s1,Paris_1_256,38533,19,20,1,0,key domain
+Paris_1_256-i22-n160-p03-s0,Paris_1_256,38592,19,19,0,0,key domain
+Paris_1_256-i22-n160-p03-s1,Paris_1_256,38619,24,28,4,0,key domain
+Paris_1_256-i22-n200-p002-s0,Paris_1_256,49079,32,43,11,0,edge encoding domain
+Paris_1_256-i22-n200-p002-s1,Paris_1_256,49872,31,38,7,0,edge encoding domain
+Paris_1_256-i22-n200-p01-s0,Paris_1_256,49883,30,37,7,0,edge encoding domain
+Paris_1_256-i22-n200-p01-s1,Paris_1_256,49688,34,43,9,0,edge encoding domain
+Paris_1_256-i22-n200-p03-s0,Paris_1_256,49996,60,71,11,0,edge encoding domain
+Paris_1_256-i22-n200-p03-s1,Paris_1_256,49936,33,42,9,0,edge encoding domain
+lak303d-i15-n41-p002-s0,lak303d,9650,2,2,0,1,positive_integer_closed_session
+lak303d-i15-n41-p002-s1,lak303d,10055,2,2,0,1,positive_integer_closed_session
+lak303d-i15-n41-p01-s0,lak303d,9888,4,4,0,1,positive_integer_closed_session
+lak303d-i15-n41-p01-s1,lak303d,10012,2,2,0,1,positive_integer_closed_session
+lak303d-i15-n41-p03-s0,lak303d,10098,2,2,0,1,positive_integer_closed_session
+lak303d-i15-n41-p03-s1,lak303d,10040,2,2,0,1,positive_integer_closed_session
+lak303d-i15-n57-p002-s0,lak303d,13739,21,34,13,1,positive_integer_closed_session
+lak303d-i15-n57-p002-s1,lak303d,13546,15,17,2,1,positive_integer_closed_session
+lak303d-i15-n57-p01-s0,lak303d,13999,15,17,2,1,positive_integer_closed_session
+lak303d-i15-n57-p01-s1,lak303d,13939,15,17,2,1,positive_integer_closed_session
+lak303d-i15-n57-p03-s0,lak303d,14037,20,26,6,1,positive_integer_closed_session
+lak303d-i15-n57-p03-s1,lak303d,14008,13,15,2,1,positive_integer_closed_session
+lak303d-i15-n73-p002-s0,lak303d,18242,25,38,13,1,positive_integer_closed_session
+lak303d-i15-n73-p002-s1,lak303d,18168,16,17,1,1,positive_integer_closed_session
+lak303d-i15-n73-p01-s0,lak303d,18247,16,17,1,1,positive_integer_closed_session
+lak303d-i15-n73-p01-s1,lak303d,18326,19,24,5,1,positive_integer_closed_session
+lak303d-i15-n73-p03-s0,lak303d,18337,23,28,5,1,positive_integer_closed_session
+lak303d-i15-n73-p03-s1,lak303d,18336,30,49,19,1,positive_integer_closed_session
+lak303d-i17-n41-p002-s0,lak303d,8818,7,9,2,1,positive_integer_closed_session
+lak303d-i17-n41-p002-s1,lak303d,10071,4,4,0,1,positive_integer_closed_session
+lak303d-i17-n41-p01-s0,lak303d,10103,4,4,0,1,positive_integer_closed_session
+lak303d-i17-n41-p01-s1,lak303d,10067,3,3,0,1,positive_integer_closed_session
+lak303d-i17-n41-p03-s0,lak303d,10138,24,28,4,1,positive_integer_closed_session
+lak303d-i17-n41-p03-s1,lak303d,10065,10,17,7,1,positive_integer_closed_session
+lak303d-i17-n57-p002-s0,lak303d,13154,25,35,10,1,positive_integer_closed_session
+lak303d-i17-n57-p002-s1,lak303d,12561,27,34,7,1,positive_integer_closed_session
+lak303d-i17-n57-p01-s0,lak303d,13724,22,28,6,1,positive_integer_closed_session
+lak303d-i17-n57-p01-s1,lak303d,13671,16,21,5,1,positive_integer_closed_session
+lak303d-i17-n57-p03-s0,lak303d,13749,18,22,4,1,positive_integer_closed_session
+lak303d-i17-n57-p03-s1,lak303d,13686,34,46,12,1,positive_integer_closed_session
+lak303d-i17-n73-p002-s0,lak303d,16809,27,31,4,1,positive_integer_closed_session
+lak303d-i17-n73-p002-s1,lak303d,17402,25,33,8,1,positive_integer_closed_session
+lak303d-i17-n73-p01-s0,lak303d,17469,31,38,7,1,positive_integer_closed_session
+lak303d-i17-n73-p01-s1,lak303d,17453,34,39,5,1,positive_integer_closed_session
+lak303d-i17-n73-p03-s0,lak303d,17480,38,50,12,1,positive_integer_closed_session
+lak303d-i17-n73-p03-s1,lak303d,17486,33,38,5,1,positive_integer_closed_session
+lak303d-i20-n41-p002-s0,lak303d,9355,12,12,0,1,positive_integer_closed_session
+lak303d-i20-n41-p002-s1,lak303d,10088,10,10,0,1,positive_integer_closed_session
+lak303d-i20-n41-p01-s0,lak303d,10039,12,17,5,1,positive_integer_closed_session
+lak303d-i20-n41-p01-s1,lak303d,10040,13,17,4,1,positive_integer_closed_session
+lak303d-i20-n41-p03-s0,lak303d,10120,7,10,3,1,positive_integer_closed_session
+lak303d-i20-n41-p03-s1,lak303d,10106,11,13,2,1,positive_integer_closed_session
+lak303d-i20-n57-p002-s0,lak303d,13839,18,29,11,1,positive_integer_closed_session
+lak303d-i20-n57-p002-s1,lak303d,14289,11,14,3,1,positive_integer_closed_session
+lak303d-i20-n57-p01-s0,lak303d,14240,12,16,4,1,positive_integer_closed_session
+lak303d-i20-n57-p01-s1,lak303d,14518,17,25,8,1,positive_integer_closed_session
+lak303d-i20-n57-p03-s0,lak303d,14586,15,22,7,1,positive_integer_closed_session
+lak303d-i20-n57-p03-s1,lak303d,14598,32,45,13,1,positive_integer_closed_session
+lak303d-i20-n73-p002-s0,lak303d,17000,19,23,4,1,positive_integer_closed_session
+lak303d-i20-n73-p002-s1,lak303d,16833,26,28,2,1,positive_integer_closed_session
+lak303d-i20-n73-p01-s0,lak303d,18021,26,35,9,1,positive_integer_closed_session
+lak303d-i20-n73-p01-s1,lak303d,17879,18,18,0,1,positive_integer_closed_session
+lak303d-i20-n73-p03-s0,lak303d,18137,43,56,13,1,positive_integer_closed_session
+lak303d-i20-n73-p03-s1,lak303d,18142,30,37,7,1,positive_integer_closed_session
+lak303d-i21-n41-p002-s0,lak303d,9337,28,33,5,1,positive_integer_closed_session
+lak303d-i21-n41-p002-s1,lak303d,9747,20,21,1,1,positive_integer_closed_session
+lak303d-i21-n41-p01-s0,lak303d,10115,27,30,3,1,positive_integer_closed_session
+lak303d-i21-n41-p01-s1,lak303d,10092,29,42,13,1,positive_integer_closed_session
+lak303d-i21-n41-p03-s0,lak303d,10134,38,48,10,1,positive_integer_closed_session
+lak303d-i21-n41-p03-s1,lak303d,10034,15,15,0,1,positive_integer_closed_session
+lak303d-i21-n57-p002-s0,lak303d,14173,28,33,5,1,positive_integer_closed_session
+lak303d-i21-n57-p002-s1,lak303d,13558,30,42,12,1,positive_integer_closed_session
+lak303d-i21-n57-p01-s0,lak303d,14513,28,44,16,1,positive_integer_closed_session
+lak303d-i21-n57-p01-s1,lak303d,14190,36,48,12,1,positive_integer_closed_session
+lak303d-i21-n57-p03-s0,lak303d,14393,20,21,1,1,positive_integer_closed_session
+lak303d-i21-n57-p03-s1,lak303d,14572,38,51,13,1,positive_integer_closed_session
+lak303d-i21-n73-p002-s0,lak303d,17954,35,42,7,1,positive_integer_closed_session
+lak303d-i21-n73-p002-s1,lak303d,17955,35,37,2,1,positive_integer_closed_session
+lak303d-i21-n73-p01-s0,lak303d,18170,42,64,22,1,positive_integer_closed_session
+lak303d-i21-n73-p01-s1,lak303d,18208,58,82,24,1,positive_integer_closed_session
+lak303d-i21-n73-p03-s0,lak303d,18186,44,57,13,1,positive_integer_closed_session
+lak303d-i21-n73-p03-s1,lak303d,18097,42,64,22,1,positive_integer_closed_session
+random-32-32-10-i16-n100-p002-s0,random-32-32-10,2116,28,35,7,1,positive_integer_closed_session
+random-32-32-10-i16-n100-p002-s1,random-32-32-10,2350,39,46,7,1,positive_integer_closed_session
+random-32-32-10-i16-n100-p01-s0,random-32-32-10,2257,31,37,6,1,positive_integer_closed_session
+random-32-32-10-i16-n100-p01-s1,random-32-32-10,2715,48,58,10,1,positive_integer_closed_session
+random-32-32-10-i16-n100-p03-s0,random-32-32-10,2894,53,62,9,1,positive_integer_closed_session
+random-32-32-10-i16-n100-p03-s1,random-32-32-10,2904,49,59,10,1,positive_integer_closed_session
+random-32-32-10-i16-n60-p002-s0,random-32-32-10,1710,17,19,2,1,positive_integer_closed_session
+random-32-32-10-i16-n60-p002-s1,random-32-32-10,1360,7,10,3,1,positive_integer_closed_session
+random-32-32-10-i16-n60-p01-s0,random-32-32-10,1721,17,23,6,1,positive_integer_closed_session
+random-32-32-10-i16-n60-p01-s1,random-32-32-10,1647,8,10,2,1,positive_integer_closed_session
+random-32-32-10-i16-n60-p03-s0,random-32-32-10,1721,15,18,3,1,positive_integer_closed_session
+random-32-32-10-i16-n60-p03-s1,random-32-32-10,1743,31,33,2,1,positive_integer_closed_session
+random-32-32-10-i16-n80-p002-s0,random-32-32-10,1993,25,26,1,1,positive_integer_closed_session
+random-32-32-10-i16-n80-p002-s1,random-32-32-10,1879,17,17,0,1,positive_integer_closed_session
+random-32-32-10-i16-n80-p01-s0,random-32-32-10,2133,36,43,7,1,positive_integer_closed_session
+random-32-32-10-i16-n80-p01-s1,random-32-32-10,2178,20,22,2,1,positive_integer_closed_session
+random-32-32-10-i16-n80-p03-s0,random-32-32-10,2302,43,50,7,1,positive_integer_closed_session
+random-32-32-10-i16-n80-p03-s1,random-32-32-10,2347,33,37,4,1,positive_integer_closed_session
+random-32-32-10-i18-n100-p002-s0,random-32-32-10,568,2,3,1,1,positive_integer_closed_session
+random-32-32-10-i18-n100-p002-s1,random-32-32-10,2860,28,30,2,1,positive_integer_closed_session
+random-32-32-10-i18-n100-p01-s0,random-32-32-10,2738,42,51,9,1,positive_integer_closed_session
+random-32-32-10-i18-n100-p01-s1,random-32-32-10,2889,37,40,3,1,positive_integer_closed_session
+random-32-32-10-i18-n100-p03-s0,random-32-32-10,3049,52,66,14,1,positive_integer_closed_session
+random-32-32-10-i18-n100-p03-s1,random-32-32-10,2923,46,53,7,1,positive_integer_closed_session
+random-32-32-10-i18-n60-p002-s0,random-32-32-10,358,0,0,0,1,positive_integer_closed_session
+random-32-32-10-i18-n60-p002-s1,random-32-32-10,1571,18,20,2,1,positive_integer_closed_session
+random-32-32-10-i18-n60-p01-s0,random-32-32-10,1667,15,18,3,1,positive_integer_closed_session
+random-32-32-10-i18-n60-p01-s1,random-32-32-10,1671,12,14,2,1,positive_integer_closed_session
+random-32-32-10-i18-n60-p03-s0,random-32-32-10,1687,17,21,4,1,positive_integer_closed_session
+random-32-32-10-i18-n60-p03-s1,random-32-32-10,1680,10,12,2,1,positive_integer_closed_session
+random-32-32-10-i18-n80-p002-s0,random-32-32-10,1165,11,11,0,1,positive_integer_closed_session
+random-32-32-10-i18-n80-p002-s1,random-32-32-10,2270,28,34,6,1,positive_integer_closed_session
+random-32-32-10-i18-n80-p01-s0,random-32-32-10,2180,18,22,4,1,positive_integer_closed_session
+random-32-32-10-i18-n80-p01-s1,random-32-32-10,2146,28,41,13,1,positive_integer_closed_session
+random-32-32-10-i18-n80-p03-s0,random-32-32-10,2232,25,32,7,1,positive_integer_closed_session
+random-32-32-10-i18-n80-p03-s1,random-32-32-10,2312,28,34,6,1,positive_integer_closed_session
+random-32-32-10-i19-n100-p002-s0,random-32-32-10,2545,40,49,9,1,positive_integer_closed_session
+random-32-32-10-i19-n100-p002-s1,random-32-32-10,1478,20,21,1,1,positive_integer_closed_session
+random-32-32-10-i19-n100-p01-s0,random-32-32-10,2722,46,56,10,1,positive_integer_closed_session
+random-32-32-10-i19-n100-p01-s1,random-32-32-10,2756,50,62,12,1,positive_integer_closed_session
+random-32-32-10-i19-n100-p03-s0,random-32-32-10,2709,41,51,10,1,positive_integer_closed_session
+random-32-32-10-i19-n100-p03-s1,random-32-32-10,2704,54,74,20,1,positive_integer_closed_session
+random-32-32-10-i19-n60-p002-s0,random-32-32-10,1141,9,9,0,1,positive_integer_closed_session
+random-32-32-10-i19-n60-p002-s1,random-32-32-10,678,3,3,0,1,positive_integer_closed_session
+random-32-32-10-i19-n60-p01-s0,random-32-32-10,1681,13,17,4,1,positive_integer_closed_session
+random-32-32-10-i19-n60-p01-s1,random-32-32-10,1396,13,18,5,1,positive_integer_closed_session
+random-32-32-10-i19-n60-p03-s0,random-32-32-10,1607,21,28,7,1,positive_integer_closed_session
+random-32-32-10-i19-n60-p03-s1,random-32-32-10,1572,5,6,1,1,positive_integer_closed_session
+random-32-32-10-i19-n80-p002-s0,random-32-32-10,1913,21,28,7,1,positive_integer_closed_session
+random-32-32-10-i19-n80-p002-s1,random-32-32-10,1755,12,12,0,1,positive_integer_closed_session
+random-32-32-10-i19-n80-p01-s0,random-32-32-10,2139,18,19,1,1,positive_integer_closed_session
+random-32-32-10-i19-n80-p01-s1,random-32-32-10,1978,31,35,4,1,positive_integer_closed_session
+random-32-32-10-i19-n80-p03-s0,random-32-32-10,2268,54,68,14,1,positive_integer_closed_session
+random-32-32-10-i19-n80-p03-s1,random-32-32-10,2262,36,41,5,1,positive_integer_closed_session
+random-32-32-10-i23-n100-p002-s0,random-32-32-10,1720,15,17,2,1,positive_integer_closed_session
+random-32-32-10-i23-n100-p002-s1,random-32-32-10,1947,22,26,4,1,positive_integer_closed_session
+random-32-32-10-i23-n100-p01-s0,random-32-32-10,2672,39,49,10,1,positive_integer_closed_session
+random-32-32-10-i23-n100-p01-s1,random-32-32-10,2609,26,29,3,1,positive_integer_closed_session
+random-32-32-10-i23-n100-p03-s0,random-32-32-10,2614,27,34,7,1,positive_integer_closed_session
+random-32-32-10-i23-n100-p03-s1,random-32-32-10,2591,35,41,6,1,positive_integer_closed_session
+random-32-32-10-i23-n60-p002-s0,random-32-32-10,1352,15,21,6,1,positive_integer_closed_session
+random-32-32-10-i23-n60-p002-s1,random-32-32-10,1433,11,12,1,1,positive_integer_closed_session
+random-32-32-10-i23-n60-p01-s0,random-32-32-10,1385,10,11,1,1,positive_integer_closed_session
+random-32-32-10-i23-n60-p01-s1,random-32-32-10,1444,10,11,1,1,positive_integer_closed_session
+random-32-32-10-i23-n60-p03-s0,random-32-32-10,1434,11,12,1,1,positive_integer_closed_session
+random-32-32-10-i23-n60-p03-s1,random-32-32-10,1400,15,17,2,1,positive_integer_closed_session
+random-32-32-10-i23-n80-p002-s0,random-32-32-10,2104,17,18,1,1,positive_integer_closed_session
+random-32-32-10-i23-n80-p002-s1,random-32-32-10,1379,19,19,0,1,positive_integer_closed_session
+random-32-32-10-i23-n80-p01-s0,random-32-32-10,2128,24,28,4,1,positive_integer_closed_session
+random-32-32-10-i23-n80-p01-s1,random-32-32-10,2022,14,15,1,1,positive_integer_closed_session
+random-32-32-10-i23-n80-p03-s0,random-32-32-10,2241,47,61,14,1,positive_integer_closed_session
+random-32-32-10-i23-n80-p03-s1,random-32-32-10,2227,33,43,10,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n110-p002-s0,warehouse-10-20-10-2-1,10068,14,15,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n110-p002-s1,warehouse-10-20-10-2-1,10065,18,19,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n110-p01-s0,warehouse-10-20-10-2-1,10285,11,13,2,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n110-p01-s1,warehouse-10-20-10-2-1,10231,34,38,4,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n110-p03-s0,warehouse-10-20-10-2-1,10404,22,22,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n110-p03-s1,warehouse-10-20-10-2-1,10345,35,52,17,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n130-p002-s0,warehouse-10-20-10-2-1,11840,22,28,6,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n130-p002-s1,warehouse-10-20-10-2-1,11453,10,10,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n130-p01-s0,warehouse-10-20-10-2-1,12361,36,42,6,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n130-p01-s1,warehouse-10-20-10-2-1,12253,29,29,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n130-p03-s0,warehouse-10-20-10-2-1,12429,50,64,14,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n130-p03-s1,warehouse-10-20-10-2-1,12382,26,27,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n150-p002-s0,warehouse-10-20-10-2-1,14108,34,40,6,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n150-p002-s1,warehouse-10-20-10-2-1,12645,14,16,2,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n150-p01-s0,warehouse-10-20-10-2-1,14248,25,28,3,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n150-p01-s1,warehouse-10-20-10-2-1,14118,29,32,3,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n150-p03-s0,warehouse-10-20-10-2-1,14269,35,41,6,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i14-n150-p03-s1,warehouse-10-20-10-2-1,14281,30,34,4,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n110-p002-s0,warehouse-10-20-10-2-1,9641,9,11,2,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n110-p002-s1,warehouse-10-20-10-2-1,9540,13,15,2,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n110-p01-s0,warehouse-10-20-10-2-1,10294,10,11,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n110-p01-s1,warehouse-10-20-10-2-1,10299,16,21,5,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n110-p03-s0,warehouse-10-20-10-2-1,10243,32,35,3,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n110-p03-s1,warehouse-10-20-10-2-1,10398,39,45,6,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n130-p002-s0,warehouse-10-20-10-2-1,11385,19,21,2,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n130-p002-s1,warehouse-10-20-10-2-1,12134,14,15,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n130-p01-s0,warehouse-10-20-10-2-1,12526,14,15,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n130-p01-s1,warehouse-10-20-10-2-1,12395,17,18,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n130-p03-s0,warehouse-10-20-10-2-1,12526,14,15,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n130-p03-s1,warehouse-10-20-10-2-1,12577,43,56,13,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n150-p002-s0,warehouse-10-20-10-2-1,13211,20,22,2,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n150-p002-s1,warehouse-10-20-10-2-1,13786,34,38,4,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n150-p01-s0,warehouse-10-20-10-2-1,14387,36,50,14,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n150-p01-s1,warehouse-10-20-10-2-1,14537,34,38,4,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n150-p03-s0,warehouse-10-20-10-2-1,14668,56,82,26,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i22-n150-p03-s1,warehouse-10-20-10-2-1,14586,37,49,12,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n110-p002-s0,warehouse-10-20-10-2-1,10829,16,21,5,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n110-p002-s1,warehouse-10-20-10-2-1,9319,7,7,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n110-p01-s0,warehouse-10-20-10-2-1,10937,34,39,5,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n110-p01-s1,warehouse-10-20-10-2-1,10919,17,18,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n110-p03-s0,warehouse-10-20-10-2-1,10941,9,9,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n110-p03-s1,warehouse-10-20-10-2-1,10993,41,60,19,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n130-p002-s0,warehouse-10-20-10-2-1,12635,13,14,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n130-p002-s1,warehouse-10-20-10-2-1,12255,14,15,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n130-p01-s0,warehouse-10-20-10-2-1,12249,21,22,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n130-p01-s1,warehouse-10-20-10-2-1,12643,13,13,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n130-p03-s0,warehouse-10-20-10-2-1,12713,52,97,45,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n130-p03-s1,warehouse-10-20-10-2-1,12699,26,29,3,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n150-p002-s0,warehouse-10-20-10-2-1,14427,40,44,4,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n150-p002-s1,warehouse-10-20-10-2-1,14714,31,35,4,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n150-p01-s0,warehouse-10-20-10-2-1,14713,31,32,1,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n150-p01-s1,warehouse-10-20-10-2-1,14264,26,31,5,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n150-p03-s0,warehouse-10-20-10-2-1,14779,36,40,4,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i23-n150-p03-s1,warehouse-10-20-10-2-1,14768,39,42,3,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n110-p002-s0,warehouse-10-20-10-2-1,9537,14,14,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n110-p002-s1,warehouse-10-20-10-2-1,9427,12,12,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n110-p01-s0,warehouse-10-20-10-2-1,9962,16,16,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n110-p01-s1,warehouse-10-20-10-2-1,10192,18,18,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n110-p03-s0,warehouse-10-20-10-2-1,10236,41,43,2,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n110-p03-s1,warehouse-10-20-10-2-1,10222,16,16,0,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n130-p002-s0,warehouse-10-20-10-2-1,11482,33,37,4,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n130-p002-s1,warehouse-10-20-10-2-1,11369,29,34,5,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n130-p01-s0,warehouse-10-20-10-2-1,11626,34,39,5,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n130-p01-s1,warehouse-10-20-10-2-1,11631,32,41,9,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n130-p03-s0,warehouse-10-20-10-2-1,11691,34,41,7,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n130-p03-s1,warehouse-10-20-10-2-1,11662,61,68,7,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n150-p002-s0,warehouse-10-20-10-2-1,13232,28,34,6,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n150-p002-s1,warehouse-10-20-10-2-1,13385,39,49,10,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n150-p01-s0,warehouse-10-20-10-2-1,13379,33,40,7,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n150-p01-s1,warehouse-10-20-10-2-1,13357,55,76,21,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n150-p03-s0,warehouse-10-20-10-2-1,13476,47,76,29,1,positive_integer_closed_session
+warehouse-10-20-10-2-1-i24-n150-p03-s1,warehouse-10-20-10-2-1,13439,53,65,12,1,positive_integer_closed_session

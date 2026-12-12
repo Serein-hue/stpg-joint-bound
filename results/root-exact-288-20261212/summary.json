@@ -1,0 +1,22 @@
+{
+  "total": 288,
+  "calibration_passed": 37,
+  "maps": {
+    "Paris_1_256": {
+      "strict": 68,
+      "equal": 4
+    },
+    "lak303d": {
+      "equal": 13,
+      "strict": 59
+    },
+    "random-32-32-10": {
+      "strict": 65,
+      "equal": 7
+    },
+    "warehouse-10-20-10-2-1": {
+      "strict": 61,
+      "equal": 11
+    }
+  }
+}

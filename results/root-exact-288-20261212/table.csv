@@ -1,0 +1,5 @@
+map,inputs,strict,equal,capture_timeout,capture_failed,model_incomplete
+Paris_1_256,72,68,4,0,0,0
+lak303d,72,59,13,0,0,0
+random-32-32-10,72,65,7,0,0,0
+warehouse-10-20-10-2-1,72,61,11,0,0,0
